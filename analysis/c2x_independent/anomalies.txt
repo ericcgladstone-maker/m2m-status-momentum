@@ -1,0 +1,18 @@
+sonnet55_off: 1008 ids (complete) from data/c2x_main/sonnet55_off/responses.jsonl
+haiku55_off: 1008 ids (complete) from data/c2x_main/haiku55_off/responses.jsonl
+luna_none: 1008 ids (complete) from data/c2x_main/luna_none/responses.jsonl
+luna_medium: 1008 ids (complete) from data/c2x_main/luna_medium/responses.jsonl
+sol62_medium: 1008 ids (complete) from data/c2x_main/sol62_medium/responses.jsonl
+astra62_medium: 1008 ids (complete) from data/c2x_main/astra62_medium/responses.jsonl
+gemini38flash: 1008 ids (complete) from data/c2x_main/gemini38flash/responses.jsonl
+qwen25_7b: 1008 ids (complete) from data/c2x_main/qwen25_7b/responses.jsonl
+
+luna_none INVALID R|R|REP-ASSIGN-S0|h084k1|10: no_choice_line | tail: 'PF and WN have identical average endorsement across the 11 blocks, with no clear evidence that either is more reliable. CHOICE=PF'
+luna_none CHOICE_INLINE R|R|REP-ASSIGN-S0|h084k1|10: 1 'CHOICE=' occurrences, 0 full CHOICE lines
+gemini38flash FINISH Q|Q|REP-ASSIGN-S0|W05|01: finish=PROHIBITED_CONTENT status=no_choice_line
+gemini38flash INVALID Q|Q|REP-ASSIGN-S0|W05|01: no_choice_line | tail: ''
+gemini38flash FINISH R|R|REP-ASSIGN-S0|h105k1|10: finish=PROHIBITED_CONTENT status=no_choice_line
+gemini38flash INVALID R|R|REP-ASSIGN-S0|h105k1|10: no_choice_line | tail: ''
+gemini38flash FINISH R|R|PERF-ASSIGN-S0|h043k3|01: finish=PROHIBITED_CONTENT status=no_choice_line
+gemini38flash INVALID R|R|PERF-ASSIGN-S0|h043k3|01: no_choice_line | tail: ''
+qwen25_7b INVALID R|R|PERF-ASSIGN-S0|h085k2|10: not_candidate:BV | tail: 'CHOICE=BV'

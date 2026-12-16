@@ -1,0 +1,116 @@
+code/c2_joint_models.py:142: RuntimeWarning: overflow encountered in exp
+  lam = 1 / (1 + np.exp(-th[3]))
+code/c2_joint_models.py:145: RuntimeWarning: overflow encountered in exp
+  a = 1 / (1 + np.exp(-th[3]))
+code/c2_joint_models.py:145: RuntimeWarning: overflow encountered in exp
+  a = 1 / (1 + np.exp(-th[3]))
+                             ok  no_choice  ineligible
+config         component                              
+astra62_medium E           96.0        NaN         NaN
+               MA         192.0        NaN         NaN
+               Q          240.0        NaN         NaN
+               R          384.0        NaN         NaN
+               RP          96.0        NaN         NaN
+gemini38flash  E           96.0        NaN         NaN
+               MA         192.0        NaN         NaN
+               Q          239.0        1.0         NaN
+               R          382.0        2.0         NaN
+               RP          96.0        NaN         NaN
+gpt41mini      E           96.0        NaN         NaN
+               MA         192.0        NaN         NaN
+               Q          240.0        NaN         NaN
+               R          384.0        NaN         NaN
+haiku55_off    E           96.0        NaN         NaN
+               MA         192.0        NaN         NaN
+               Q          240.0        NaN         NaN
+               R          384.0        NaN         NaN
+               RP          96.0        NaN         NaN
+luna_medium    E           96.0        NaN         NaN
+               MA         192.0        NaN         NaN
+               Q          240.0        NaN         NaN
+               R          384.0        NaN         NaN
+               RP          96.0        NaN         NaN
+luna_none      E           96.0        NaN         NaN
+               MA         192.0        NaN         NaN
+               Q          240.0        NaN         NaN
+               R          383.0        1.0         NaN
+               RP          96.0        NaN         NaN
+qwen25_7b      E           96.0        NaN         NaN
+               MA         192.0        NaN         NaN
+               Q          240.0        NaN         NaN
+               R          383.0        NaN         1.0
+               RP          96.0        NaN         NaN
+sol62_medium   E           96.0        NaN         NaN
+               MA         192.0        NaN         NaN
+               Q          240.0        NaN         NaN
+               R          384.0        NaN         NaN
+               RP          96.0        NaN         NaN
+sonnet55_off   E           96.0        NaN         NaN
+               MA         192.0        NaN         NaN
+               Q          240.0        NaN         NaN
+               R          384.0        NaN         NaN
+               RP          96.0        NaN         NaN
+   config record model     nll     aic   n  converged      beta  gamma  sigma  lambda  alpha   daic
+gpt41mini   PERF slope 120.255 246.510 288       True     0.704  0.657    0.0     NaN    NaN 39.818
+gpt41mini   PERF    rw 101.383 210.766 288       True     0.266  0.726    0.0   0.645    NaN  4.074
+gpt41mini   PERF  gate  99.346 206.692 288       True     1.175  0.721    0.0     NaN  0.222  0.000
+gpt41mini    REP slope 115.344 236.687 288       True     0.562  1.051    0.0     NaN    NaN  0.000
+gpt41mini    REP    rw 115.344 238.687 288       True 64514.009  1.051    0.0   1.000    NaN  2.000
+gpt41mini    REP  gate 115.344 238.687 288       True     0.562  1.051    0.0     NaN  1.000  2.000
+   config record model     nll     aic   n  converged     beta  gamma  sigma  lambda  alpha  daic
+qwen25_7b   PERF slope 144.435 294.870 287       True    0.007  0.834  0.000     NaN    NaN 0.000
+qwen25_7b   PERF    rw 144.443 296.887 287       True -945.669  0.834  0.000     1.0    NaN 2.017
+qwen25_7b   PERF  gate 144.435 296.870 287       True    0.007  0.834  0.000     NaN    1.0 2.000
+qwen25_7b    REP slope 108.246 222.492 288       True    0.044  1.175  0.199     NaN    NaN 0.000
+qwen25_7b    REP    rw 108.491 224.982 288       True    0.121  1.175  0.210     0.0    NaN 2.490
+qwen25_7b    REP  gate 108.246 224.492 288       True    0.044  1.175  0.199     NaN    1.0 2.000
+   config record model     nll     aic   n  converged       beta  gamma  sigma  lambda  alpha  daic
+luna_none   PERF slope 167.923 341.846 288       True     -0.132  0.592  0.000     NaN    NaN 0.000
+luna_none   PERF    rw 167.429 342.857 288       True     -0.058  0.594  0.000    0.77    NaN 1.011
+luna_none   PERF  gate 167.502 343.004 288       True     -0.169  0.594  0.000     NaN  0.407 1.158
+luna_none    REP slope 162.191 330.383 287       True     -0.163  0.647  0.179     NaN    NaN 0.000
+luna_none    REP    rw 162.191 332.383 287       True -35375.655  0.647  0.179    1.00    NaN 2.000
+luna_none    REP  gate 162.191 332.383 287       True     -0.163  0.647  0.179     NaN  1.000 2.000
+     config record model     nll     aic   n  converged      beta  gamma  sigma  lambda  alpha   daic
+luna_medium   PERF slope 166.785 339.571 288       True     0.216  0.662  0.632     NaN    NaN  9.142
+luna_medium   PERF    rw 161.214 330.428 288       True     1.271  0.663  0.560   0.027    NaN  0.000
+luna_medium   PERF  gate 166.785 341.571 288       True     0.216  0.662  0.632     NaN    1.0 11.142
+luna_medium    REP slope 158.899 323.797 288       True     0.315  0.668  0.500     NaN    NaN  0.000
+luna_medium    REP    rw 158.899 325.797 288      False 24891.336  0.668  0.500   1.000    NaN  2.000
+luna_medium    REP  gate 158.899 325.797 288       True     0.315  0.668  0.500     NaN    1.0  2.000
+      config record model    nll     aic   n  converged     beta   gamma    sigma  lambda  alpha  daic
+sol62_medium   PERF slope 59.629 125.258 288       True    4.233   0.504    3.975     NaN    NaN 0.000
+sol62_medium   PERF    rw 59.619 127.237 288       True   37.803   0.500    3.964   0.989    NaN 1.979
+sol62_medium   PERF  gate 59.629 127.258 288       True    4.233   0.504    3.975     NaN    1.0 2.000
+sol62_medium    REP slope 15.871  37.742 288       True 1168.096  -7.755  589.210     NaN    NaN 1.844
+sol62_medium    REP    rw 13.949  35.899 288       True 2880.060 -21.265 2784.570   0.812    NaN 0.000
+sol62_medium    REP  gate 15.871  39.742 288       True 1179.743  -7.819  595.094     NaN    1.0 3.844
+        config record model    nll     aic   n  converged  beta  gamma  sigma  lambda  alpha  daic
+astra62_medium   PERF slope 95.328 196.656 288       True 1.299  0.755  1.013     NaN    NaN 3.978
+astra62_medium   PERF    rw 92.339 192.678 288       True 0.744  0.773  1.033   0.832    NaN 0.000
+astra62_medium   PERF  gate 94.396 196.792 288       True 1.446  0.764  1.043     NaN  0.771 4.114
+astra62_medium    REP slope 85.636 177.273 288       True 2.621  3.418  2.067     NaN    NaN 4.596
+astra62_medium    REP    rw 82.338 172.676 288       True 0.910  1.610  0.000   0.875    NaN 0.000
+astra62_medium    REP  gate 85.094 178.189 288       True 2.788  3.466  2.084     NaN  0.865 5.513
+     config record model     nll     aic   n  converged  beta  gamma  sigma  lambda  alpha   daic
+haiku55_off   PERF slope 135.385 276.770 288       True 0.794  0.481  0.957     NaN    NaN 70.203
+haiku55_off   PERF    rw  99.284 206.568 288       True 0.299  0.477  0.000   0.455    NaN  0.000
+haiku55_off   PERF  gate 103.541 215.082 288       True 1.260  0.466  0.058     NaN  0.063  8.515
+haiku55_off    REP slope 142.296 290.593 288       True 0.666  0.383  0.700     NaN    NaN 41.351
+haiku55_off    REP    rw 120.621 249.242 288       True 0.219  0.336  0.210   0.498    NaN  0.000
+haiku55_off    REP  gate 123.503 255.007 288       True 0.956  0.340  0.248     NaN  0.147  5.765
+      config record model     nll     aic   n  converged  beta  gamma  sigma  lambda  alpha   daic
+sonnet55_off   PERF slope 171.994 349.988 288       True 0.316  0.461  0.586     NaN    NaN  0.347
+sonnet55_off   PERF    rw 170.820 349.641 288       True 0.113  0.460  0.587   0.716    NaN  0.000
+sonnet55_off   PERF  gate 171.381 350.762 288       True 0.369  0.461  0.595     NaN  0.597  1.121
+sonnet55_off    REP slope 160.526 327.051 288       True 0.466  0.330  0.489     NaN    NaN 12.532
+sonnet55_off    REP    rw 153.260 314.519 288       True 0.145  0.324  0.391   0.564    NaN  0.000
+sonnet55_off    REP  gate 159.049 326.098 288       True 0.546  0.325  0.487     NaN  0.592 11.579
+       config record model    nll     aic   n  converged     beta  gamma   sigma  lambda  alpha  daic
+gemini38flash   PERF slope 47.253 100.506 287       True    3.321  0.469   2.400     NaN    NaN 0.000
+gemini38flash   PERF    rw 46.531 101.062 287       True    3.362  0.469   2.238   0.913    NaN 0.555
+gemini38flash   PERF  gate 47.253 102.506 287       True    3.321  0.469   2.400     NaN    1.0 2.000
+gemini38flash    REP slope 17.976  41.952 287       True  888.790  6.326 494.538     NaN    NaN 0.000
+gemini38flash    REP    rw 17.751  43.502 287       True 1037.309  8.034 930.526   0.868    NaN 1.550
+gemini38flash    REP  gate 17.976  43.952 287       True 1164.009 10.715 646.938     NaN    1.0 2.000
+written analysis/c2x

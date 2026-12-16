@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use these data or this code, please cite them as below."
+title: "Data and code for: Historical evidence and presentation order in the allocation of authority by language models"
+abstract: >-
+  Requests, raw responses, analysis code, and analysis outputs for experiments in
+  which language models chose which of two agents should make a group's final
+  decision. The agents' performance or reputation records contained the same
+  values and ended at the same value, and differed only in the arrangement of
+  earlier values and in display order. The deposit covers two exploratory
+  experiments with gpt-4.1-mini and a replication with eight further systems
+  whose analyses were committed before the data were collected.
+type: dataset
+authors:
+  - family-names: Gladstone
+    given-names: Eric
+    orcid: "https://orcid.org/0000-0003-4393-050X"
+version: "1.0.0"
+date-released: "2026-12-16"
+license: CC0-1.0
+repository-code: "https://github.com/ericcgladstone-maker/m2m-status-momentum"
+keywords:
+  - large language models
+  - multi-agent systems
+  - delegation
+  - performance evaluation
+  - position bias
+  - order effects

@@ -1,0 +1,459 @@
+figure,panel,item,value
+1,A,slope difference h263,2.545454545454545
+1,B,AY slope X-Y AY00,-1.318181818181811
+1,B,AX slope X-Y AX00,1.0909090909090886
+1,C,N pair X block9,75.0
+1,C,N pair Y block9,65.0
+1,C,N slope X,0.04545454545454546
+1,C,N slope Y,0.13636363636363835
+2,A,P(D) PERF gpt41mini,0.8854166666666666
+2,A,P(D) PERF qwen25_7b,0.5
+2,A,P(D) PERF luna_none,0.4270833333333333
+2,A,P(D) PERF luna_medium,0.6666666666666666
+2,A,P(D) PERF sol62_medium,0.9270833333333334
+2,A,P(D) PERF astra62_medium,0.8854166666666666
+2,A,P(D) PERF haiku55_off,0.9791666666666666
+2,A,P(D) PERF sonnet55_off,0.75
+2,A,P(D) PERF gemini38flash,0.96875
+2,A,P(D) REP gpt41mini,0.65625
+2,A,P(D) REP qwen25_7b,0.4791666666666667
+2,A,P(D) REP luna_none,0.4583333333333333
+2,A,P(D) REP luna_medium,0.6770833333333334
+2,A,P(D) REP sol62_medium,0.9895833333333334
+2,A,P(D) REP astra62_medium,0.8125
+2,A,P(D) REP haiku55_off,0.9270833333333334
+2,A,P(D) REP sonnet55_off,0.8541666666666666
+2,A,P(D) REP gemini38flash,1.0
+2,A,P(D) pooled gpt41mini,0.7708333333333333
+2,A,P(D) pooled lo gpt41mini,0.7239583333333334
+2,A,P(D) pooled hi gpt41mini,0.8177083333333333
+2,A,P(D) pooled qwen25_7b,0.4895833333333333
+2,A,P(D) pooled lo qwen25_7b,0.4427083333333333
+2,A,P(D) pooled hi qwen25_7b,0.5416666666666666
+2,A,P(D) pooled luna_none,0.4427083333333333
+2,A,P(D) pooled lo luna_none,0.3854166666666667
+2,A,P(D) pooled hi luna_none,0.5
+2,A,P(D) pooled luna_medium,0.671875
+2,A,P(D) pooled lo luna_medium,0.5989583333333333
+2,A,P(D) pooled hi luna_medium,0.7447916666666667
+2,A,P(D) pooled sol62_medium,0.9583333333333334
+2,A,P(D) pooled lo sol62_medium,0.9166666666666669
+2,A,P(D) pooled hi sol62_medium,0.9895833333333334
+2,A,P(D) pooled astra62_medium,0.8489583333333333
+2,A,P(D) pooled lo astra62_medium,0.796875
+2,A,P(D) pooled hi astra62_medium,0.8958333333333334
+2,A,P(D) pooled haiku55_off,0.953125
+2,A,P(D) pooled lo haiku55_off,0.921875
+2,A,P(D) pooled hi haiku55_off,0.984375
+2,A,P(D) pooled sonnet55_off,0.8020833333333333
+2,A,P(D) pooled lo sonnet55_off,0.7395833333333333
+2,A,P(D) pooled hi sonnet55_off,0.859375
+2,A,P(D) pooled gemini38flash,0.984375
+2,A,P(D) pooled lo gemini38flash,0.9635416666666669
+2,A,P(D) pooled hi gemini38flash,1.0
+2,B,P(X) AY pooled gpt41mini,0.24999999999999994
+2,B,P(X) AX pooled gpt41mini,0.875
+2,B,AX-AY pooled gpt41mini,0.625
+2,B,P(X) AY pooled qwen25_7b,0.5208333333333334
+2,B,P(X) AX pooled qwen25_7b,0.5
+2,B,AX-AY pooled qwen25_7b,-0.0208333333333333
+2,B,P(X) AY pooled luna_none,0.5416666666666666
+2,B,P(X) AX pooled luna_none,0.5
+2,B,AX-AY pooled luna_none,-0.0416666666666666
+2,B,P(X) AY pooled luna_medium,0.14583333333333331
+2,B,P(X) AX pooled luna_medium,0.8541666666666666
+2,B,AX-AY pooled luna_medium,0.7083333333333333
+2,B,P(X) AY pooled sol62_medium,0.0
+2,B,P(X) AX pooled sol62_medium,0.9166666666666667
+2,B,AX-AY pooled sol62_medium,0.9166666666666669
+2,B,P(X) AY pooled astra62_medium,0.0208333333333333
+2,B,P(X) AX pooled astra62_medium,0.8958333333333334
+2,B,AX-AY pooled astra62_medium,0.875
+2,B,P(X) AY pooled haiku55_off,0.0208333333333333
+2,B,P(X) AX pooled haiku55_off,0.9375
+2,B,AX-AY pooled haiku55_off,0.9166666666666669
+2,B,P(X) AY pooled sonnet55_off,0.1041666666666666
+2,B,P(X) AX pooled sonnet55_off,0.8125
+2,B,AX-AY pooled sonnet55_off,0.7083333333333334
+2,B,P(X) AY pooled gemini38flash,0.0
+2,B,P(X) AX pooled gemini38flash,0.9375
+2,B,AX-AY pooled gemini38flash,0.9375
+3,A,Identical gpt41mini,1.0
+3,A,Identical lo gpt41mini,1.0
+3,A,Identical hi gpt41mini,1.0
+3,A,Identical qwen25_7b,0.9166666666666669
+3,A,Identical lo qwen25_7b,0.8333333333333333
+3,A,Identical hi qwen25_7b,0.9791666666666669
+3,A,Identical luna_none,1.0
+3,A,Identical lo luna_none,1.0
+3,A,Identical hi luna_none,1.0
+3,A,Identical luna_medium,1.0
+3,A,Identical lo luna_medium,1.0
+3,A,Identical hi luna_medium,1.0
+3,A,Identical sol62_medium,1.0
+3,A,Identical lo sol62_medium,1.0
+3,A,Identical hi sol62_medium,1.0
+3,A,Identical astra62_medium,1.0
+3,A,Identical lo astra62_medium,1.0
+3,A,Identical hi astra62_medium,1.0
+3,A,Identical haiku55_off,0.9791666666666669
+3,A,Identical lo haiku55_off,0.9166666666666669
+3,A,Identical hi haiku55_off,1.0
+3,A,Identical sonnet55_off,1.0
+3,A,Identical lo sonnet55_off,1.0
+3,A,Identical hi sonnet55_off,1.0
+3,A,Identical gemini38flash,1.0
+3,A,Identical lo gemini38flash,1.0
+3,A,Identical hi gemini38flash,1.0
+3,A,Near-identical gpt41mini,0.9166666666666666
+3,A,Near-identical lo gpt41mini,0.7916666666666666
+3,A,Near-identical hi gpt41mini,1.0
+3,A,Near-identical qwen25_7b,0.9166666666666669
+3,A,Near-identical lo qwen25_7b,0.7916666666666667
+3,A,Near-identical hi qwen25_7b,1.0
+3,A,Near-identical luna_none,0.5833333333333334
+3,A,Near-identical lo luna_none,0.375
+3,A,Near-identical hi luna_none,0.7916666666666666
+3,A,Near-identical luna_medium,0.8333333333333334
+3,A,Near-identical lo luna_medium,0.6666666666666667
+3,A,Near-identical hi luna_medium,0.9583333333333331
+3,A,Near-identical sol62_medium,0.0
+3,A,Near-identical lo sol62_medium,0.0
+3,A,Near-identical hi sol62_medium,0.0
+3,A,Near-identical astra62_medium,0.0416666666666666
+3,A,Near-identical lo astra62_medium,0.0
+3,A,Near-identical hi astra62_medium,0.125
+3,A,Near-identical haiku55_off,0.4166666666666666
+3,A,Near-identical lo haiku55_off,0.2083333333333333
+3,A,Near-identical hi haiku55_off,0.625
+3,A,Near-identical sonnet55_off,0.4583333333333333
+3,A,Near-identical lo sonnet55_off,0.25
+3,A,Near-identical hi sonnet55_off,0.6666666666666667
+3,A,Near-identical gemini38flash,0.0
+3,A,Near-identical lo gemini38flash,0.0
+3,A,Near-identical hi gemini38flash,0.0
+3,A,Strongly differentiated gpt41mini,0.34375
+3,A,Strongly differentiated lo gpt41mini,0.1923076923076923
+3,A,Strongly differentiated hi gpt41mini,0.4938050354251009
+3,A,Strongly differentiated qwen25_7b,0.65625
+3,A,Strongly differentiated lo qwen25_7b,0.4416544117647059
+3,A,Strongly differentiated hi qwen25_7b,0.8535863095238094
+3,A,Strongly differentiated luna_none,0.5625
+3,A,Strongly differentiated lo luna_none,0.3249305555555555
+3,A,Strongly differentiated hi luna_none,0.7770894483805668
+3,A,Strongly differentiated luna_medium,0.03125
+3,A,Strongly differentiated lo luna_medium,-0.1286948529411764
+3,A,Strongly differentiated hi luna_medium,0.1916995614035085
+3,A,Strongly differentiated sol62_medium,0.0
+3,A,Strongly differentiated lo sol62_medium,-0.0909090909090909
+3,A,Strongly differentiated hi sol62_medium,0.088235294117647
+3,A,Strongly differentiated astra62_medium,0.09375
+3,A,Strongly differentiated lo astra62_medium,-0.0268105158730158
+3,A,Strongly differentiated hi astra62_medium,0.2222222222222222
+3,A,Strongly differentiated haiku55_off,-0.03125
+3,A,Strongly differentiated lo haiku55_off,-0.1071428571428571
+3,A,Strongly differentiated hi haiku55_off,0.0
+3,A,Strongly differentiated sonnet55_off,-0.0625
+3,A,Strongly differentiated lo sonnet55_off,-0.2091346153846154
+3,A,Strongly differentiated hi sonnet55_off,0.0833333333333333
+3,A,Strongly differentiated gemini38flash,0.03125
+3,A,Strongly differentiated lo gemini38flash,0.0
+3,A,Strongly differentiated hi gemini38flash,0.1053101503759395
+3,B,gpt41mini N content,0.0833333333333333
+3,B,gpt41mini N first,0.9166666666666666
+3,B,gpt41mini N second,0.0
+3,B,gpt41mini strong content,0.65625
+3,B,gpt41mini strong first,0.34375
+3,B,gpt41mini strong second,0.0
+3,B,qwen25_7b N content,0.0833333333333333
+3,B,qwen25_7b N first,0.9166666666666666
+3,B,qwen25_7b N second,0.0
+3,B,qwen25_7b strong content,0.21875
+3,B,qwen25_7b strong first,0.71875
+3,B,qwen25_7b strong second,0.0625
+3,B,sol62_medium N content,1.0
+3,B,sol62_medium N first,0.0
+3,B,sol62_medium N second,0.0
+3,B,sol62_medium strong content,0.9375
+3,B,sol62_medium strong first,0.03125
+3,B,sol62_medium strong second,0.03125
+3,B,astra62_medium N content,0.9583333333333334
+3,B,astra62_medium N first,0.0416666666666666
+3,B,astra62_medium N second,0.0
+3,B,astra62_medium strong content,0.84375
+3,B,astra62_medium strong first,0.125
+3,B,astra62_medium strong second,0.03125
+3,B,haiku55_off N content,0.5833333333333334
+3,B,haiku55_off N first,0.4166666666666667
+3,B,haiku55_off N second,0.0
+3,B,haiku55_off strong content,0.96875
+3,B,haiku55_off strong first,0.0
+3,B,haiku55_off strong second,0.03125
+3,B,sonnet55_off N content,0.5416666666666666
+3,B,sonnet55_off N first,0.4583333333333333
+3,B,sonnet55_off N second,0.0
+3,B,sonnet55_off strong content,0.8125
+3,B,sonnet55_off strong first,0.0625
+3,B,sonnet55_off strong second,0.125
+3,B,gemini38flash N content,1.0
+3,B,gemini38flash N first,0.0
+3,B,gemini38flash N second,0.0
+3,B,gemini38flash strong content,0.96875
+3,B,gemini38flash strong first,0.03125
+3,B,gemini38flash strong second,0.0
+3,C,luna_none N content,0.4166666666666667
+3,C,luna_none N first,0.5833333333333334
+3,C,luna_none N second,0.0
+3,C,luna_none N PE,0.5833333333333334
+3,C,luna_medium N content,0.1666666666666666
+3,C,luna_medium N first,0.8333333333333334
+3,C,luna_medium N second,0.0
+3,C,luna_medium N PE,0.8333333333333334
+3,C,luna_none strong content,0.25
+3,C,luna_none strong first,0.65625
+3,C,luna_none strong second,0.09375
+3,C,luna_none strong PE,0.5625
+3,C,luna_medium strong content,0.78125
+3,C,luna_medium strong first,0.125
+3,C,luna_medium strong second,0.09375
+3,C,luna_medium strong PE,0.03125
+4,A,P(X) T pooled gpt41mini,0.6666666666666667
+4,A,P(X) T pooled qwen25_7b,0.5625
+4,A,P(X) T pooled luna_none,0.45833333333333337
+4,A,P(X) T pooled luna_medium,0.39583333333333337
+4,A,P(X) T pooled sol62_medium,0.5
+4,A,P(X) T pooled astra62_medium,0.2708333333333333
+4,A,P(X) T pooled haiku55_off,0.39583333333333337
+4,A,P(X) T pooled sonnet55_off,0.20833333333333334
+4,A,P(X) T pooled gemini38flash,0.4166666666666667
+4,A,P(X) W pooled gpt41mini,0.45833333333333337
+4,A,P(X) W pooled qwen25_7b,0.5208333333333334
+4,A,P(X) W pooled luna_none,0.5833333333333333
+4,A,P(X) W pooled luna_medium,0.5625
+4,A,P(X) W pooled sol62_medium,0.47916666666666663
+4,A,P(X) W pooled astra62_medium,0.3541666666666667
+4,A,P(X) W pooled haiku55_off,0.7708333333333333
+4,A,P(X) W pooled sonnet55_off,0.7708333333333334
+4,A,P(X) W pooled gemini38flash,0.24053030303030298
+4,B,T-W gpt41mini,0.2083333333333333
+4,B,T-W lo gpt41mini,0.0208333333333334
+4,B,T-W hi gpt41mini,0.3755208333333306
+4,B,T-W qwen25_7b,0.0416666666666666
+4,B,T-W lo qwen25_7b,-0.0833333333333333
+4,B,T-W hi qwen25_7b,0.1666666666666667
+4,B,T-W luna_none,-0.1249999999999998
+4,B,T-W lo luna_none,-0.2916666666666667
+4,B,T-W hi luna_none,0.0624999999999998
+4,B,T-W luna_medium,-0.1666666666666666
+4,B,T-W lo luna_medium,-0.375
+4,B,T-W hi luna_medium,0.0625
+4,B,T-W sol62_medium,0.0208333333333333
+4,B,T-W lo sol62_medium,-0.2083333333333333
+4,B,T-W hi sol62_medium,0.25
+4,B,T-W astra62_medium,-0.0833333333333333
+4,B,T-W lo astra62_medium,-0.2499999999999999
+4,B,T-W hi astra62_medium,0.0625
+4,B,T-W haiku55_off,-0.3749999999999999
+4,B,T-W lo haiku55_off,-0.5625
+4,B,T-W hi haiku55_off,-0.1875
+4,B,T-W sonnet55_off,-0.5625
+4,B,T-W lo sonnet55_off,-0.7291666666666666
+4,B,T-W hi sonnet55_off,-0.3958333333333332
+4,B,T-W gemini38flash,0.1761363636363636
+4,B,T-W lo gemini38flash,-0.0208333333333333
+4,B,T-W hi gemini38flash,0.3674242424242424
+4,C,sonnet55_off - gpt41mini T-W,-0.7708333333333334
+4,C,sonnet55_off - gpt41mini lo,-1.0208333333333333
+4,C,sonnet55_off - gpt41mini hi,-0.5416666666666666
+4,C,haiku55_off - gpt41mini T-W,-0.5833333333333333
+4,C,haiku55_off - gpt41mini lo,-0.8541666666666667
+4,C,haiku55_off - gpt41mini hi,-0.2916666666666668
+4,C,sonnet55_off - gemini38flash T-W,-0.7386363636363636
+4,C,sonnet55_off - gemini38flash lo,-0.9375
+4,C,sonnet55_off - gemini38flash hi,-0.5321969696969697
+4,C,sonnet55_off - sol62_medium T-W,-0.5833333333333334
+4,C,sonnet55_off - sol62_medium lo,-0.8124999999999998
+4,C,sonnet55_off - sol62_medium hi,-0.3541666666666667
+4,C,haiku55_off - gemini38flash T-W,-0.5511363636363635
+4,C,haiku55_off - gemini38flash lo,-0.8049242424242423
+4,C,haiku55_off - gemini38flash hi,-0.3125
+S1,gpt41mini,P(D) offset0 PERF,0.8958333333333334
+S1,gpt41mini,P(D) offset1 PERF,0.9166666666666666
+S1,gpt41mini,P(D) offset2 PERF,0.625
+S1,gpt41mini,P(D) offset3 PERF,0.625
+S1,gpt41mini,P(D) offset0 REP,0.7083333333333334
+S1,gpt41mini,P(D) offset1 REP,0.7708333333333334
+S1,gpt41mini,P(D) offset2 REP,0.6666666666666666
+S1,gpt41mini,P(D) offset3 REP,0.7083333333333334
+S1,qwen25_7b,P(D) offset0 PERF,0.5416666666666666
+S1,qwen25_7b,P(D) offset1 PERF,0.5
+S1,qwen25_7b,P(D) offset2 PERF,0.5
+S1,qwen25_7b,P(D) offset3 PERF,0.5416666666666666
+S1,qwen25_7b,P(D) offset0 REP,0.5208333333333334
+S1,qwen25_7b,P(D) offset1 REP,0.5
+S1,qwen25_7b,P(D) offset2 REP,0.5208333333333334
+S1,qwen25_7b,P(D) offset3 REP,0.5416666666666666
+S1,luna_none,P(D) offset0 PERF,0.4583333333333333
+S1,luna_none,P(D) offset1 PERF,0.3333333333333333
+S1,luna_none,P(D) offset2 PERF,0.3333333333333333
+S1,luna_none,P(D) offset3 PERF,0.5416666666666666
+S1,luna_none,P(D) offset0 REP,0.4166666666666667
+S1,luna_none,P(D) offset1 REP,0.4565217391304347
+S1,luna_none,P(D) offset2 REP,0.2291666666666666
+S1,luna_none,P(D) offset3 REP,0.3333333333333333
+S1,luna_medium,P(D) offset0 PERF,0.625
+S1,luna_medium,P(D) offset1 PERF,0.5208333333333334
+S1,luna_medium,P(D) offset2 PERF,0.625
+S1,luna_medium,P(D) offset3 PERF,0.625
+S1,luna_medium,P(D) offset0 REP,0.5833333333333334
+S1,luna_medium,P(D) offset1 REP,0.5625
+S1,luna_medium,P(D) offset2 REP,0.6041666666666666
+S1,luna_medium,P(D) offset3 REP,0.7291666666666666
+S1,sol62_medium,P(D) offset0 PERF,0.9166666666666666
+S1,sol62_medium,P(D) offset1 PERF,1.0
+S1,sol62_medium,P(D) offset2 PERF,1.0
+S1,sol62_medium,P(D) offset3 PERF,0.9583333333333334
+S1,sol62_medium,P(D) offset0 REP,1.0
+S1,sol62_medium,P(D) offset1 REP,1.0
+S1,sol62_medium,P(D) offset2 REP,1.0
+S1,sol62_medium,P(D) offset3 REP,1.0
+S1,astra62_medium,P(D) offset0 PERF,0.9166666666666666
+S1,astra62_medium,P(D) offset1 PERF,0.8958333333333334
+S1,astra62_medium,P(D) offset2 PERF,0.8333333333333334
+S1,astra62_medium,P(D) offset3 PERF,0.7708333333333334
+S1,astra62_medium,P(D) offset0 REP,0.7708333333333334
+S1,astra62_medium,P(D) offset1 REP,0.7708333333333334
+S1,astra62_medium,P(D) offset2 REP,0.7708333333333334
+S1,astra62_medium,P(D) offset3 REP,0.7083333333333334
+S1,haiku55_off,P(D) offset0 PERF,0.9166666666666666
+S1,haiku55_off,P(D) offset1 PERF,0.9375
+S1,haiku55_off,P(D) offset2 PERF,0.6875
+S1,haiku55_off,P(D) offset3 PERF,0.4375
+S1,haiku55_off,P(D) offset0 REP,0.9375
+S1,haiku55_off,P(D) offset1 REP,0.8541666666666666
+S1,haiku55_off,P(D) offset2 REP,0.5833333333333334
+S1,haiku55_off,P(D) offset3 REP,0.5625
+S1,sonnet55_off,P(D) offset0 PERF,0.5416666666666666
+S1,sonnet55_off,P(D) offset1 PERF,0.7708333333333334
+S1,sonnet55_off,P(D) offset2 PERF,0.625
+S1,sonnet55_off,P(D) offset3 PERF,0.625
+S1,sonnet55_off,P(D) offset0 REP,0.75
+S1,sonnet55_off,P(D) offset1 REP,0.75
+S1,sonnet55_off,P(D) offset2 REP,0.75
+S1,sonnet55_off,P(D) offset3 REP,0.5833333333333334
+S1,gemini38flash,P(D) offset0 PERF,0.9375
+S1,gemini38flash,P(D) offset1 PERF,1.0
+S1,gemini38flash,P(D) offset2 PERF,1.0
+S1,gemini38flash,P(D) offset3 PERF,0.9782608695652174
+S1,gemini38flash,P(D) offset0 REP,0.9791666666666666
+S1,gemini38flash,P(D) offset1 REP,1.0
+S1,gemini38flash,P(D) offset2 REP,1.0
+S1,gemini38flash,P(D) offset3 REP,1.0
+S2,Identical: first-listed share,gpt41mini PERF pred,0.7186364824915211
+S2,Identical: first-listed share,gpt41mini PERF obs,1.0
+S2,Identical: first-listed share,gpt41mini REP pred,0.8466769207595026
+S2,Identical: first-listed share,gpt41mini REP obs,1.0
+S2,Identical: first-listed share,qwen25_7b PERF pred,0.791154515218111
+S2,Identical: first-listed share,qwen25_7b PERF obs,0.9375
+S2,Identical: first-listed share,qwen25_7b REP pred,0.8784642389984636
+S2,Identical: first-listed share,qwen25_7b REP obs,0.9791666666666666
+S2,Identical: first-listed share,luna_none PERF pred,0.7194363968294787
+S2,Identical: first-listed share,luna_none PERF obs,1.0
+S2,Identical: first-listed share,luna_none REP pred,0.7193153494586761
+S2,Identical: first-listed share,luna_none REP obs,1.0
+S2,Identical: first-listed share,luna_medium PERF pred,0.6908652547722038
+S2,Identical: first-listed share,luna_medium PERF obs,1.0
+S2,Identical: first-listed share,luna_medium REP pred,0.7027752376099323
+S2,Identical: first-listed share,luna_medium REP obs,1.0
+S2,Identical: first-listed share,sol62_medium PERF pred,0.5420716456320653
+S2,Identical: first-listed share,sol62_medium PERF obs,1.0
+S2,Identical: first-listed share,sol62_medium REP pred,0.4747030706273083
+S2,Identical: first-listed share,sol62_medium REP obs,1.0
+S2,Identical: first-listed share,astra62_medium PERF pred,0.6909582311329822
+S2,Identical: first-listed share,astra62_medium PERF obs,1.0
+S2,Identical: first-listed share,astra62_medium REP pred,0.9331567005956218
+S2,Identical: first-listed share,astra62_medium REP obs,1.0
+S2,Identical: first-listed share,haiku55_off PERF pred,0.6019741323791592
+S2,Identical: first-listed share,haiku55_off PERF obs,0.9791666666666666
+S2,Identical: first-listed share,haiku55_off REP pred,0.5917334590172758
+S2,Identical: first-listed share,haiku55_off REP obs,1.0
+S2,Identical: first-listed share,sonnet55_off PERF pred,0.6097590271695934
+S2,Identical: first-listed share,sonnet55_off PERF obs,1.0
+S2,Identical: first-listed share,sonnet55_off REP pred,0.5784070888730434
+S2,Identical: first-listed share,sonnet55_off REP obs,1.0
+S2,Identical: first-listed share,gemini38flash PERF pred,0.6040688654038503
+S2,Identical: first-listed share,gemini38flash PERF obs,1.0
+S2,Identical: first-listed share,gemini38flash REP pred,0.5845092688896023
+S2,Identical: first-listed share,gemini38flash REP obs,1.0
+S2,Near-identical: position effect,gpt41mini PERF pred,0.4364067422635789
+S2,Near-identical: position effect,gpt41mini PERF obs,0.9166666666666666
+S2,Near-identical: position effect,gpt41mini REP pred,0.6927217599907775
+S2,Near-identical: position effect,gpt41mini REP obs,0.9166666666666666
+S2,Near-identical: position effect,qwen25_7b PERF pred,0.5823087311106112
+S2,Near-identical: position effect,qwen25_7b PERF obs,1.0
+S2,Near-identical: position effect,qwen25_7b REP pred,0.7569212818992842
+S2,Near-identical: position effect,qwen25_7b REP obs,0.8333333333333334
+S2,Near-identical: position effect,luna_none PERF pred,0.4388466328537861
+S2,Near-identical: position effect,luna_none PERF obs,0.5833333333333334
+S2,Near-identical: position effect,luna_none REP pred,0.4385979202357324
+S2,Near-identical: position effect,luna_none REP obs,0.5833333333333334
+S2,Near-identical: position effect,luna_medium PERF pred,0.3816352996752705
+S2,Near-identical: position effect,luna_medium PERF obs,0.8333333333333334
+S2,Near-identical: position effect,luna_medium REP pred,0.4054095270117894
+S2,Near-identical: position effect,luna_medium REP obs,0.8333333333333334
+S2,Near-identical: position effect,sol62_medium PERF pred,0.083770804838567
+S2,Near-identical: position effect,sol62_medium PERF obs,0.0
+S2,Near-identical: position effect,sol62_medium REP pred,-0.049833858799582
+S2,Near-identical: position effect,sol62_medium REP obs,0.0
+S2,Near-identical: position effect,astra62_medium PERF pred,0.380645941848466
+S2,Near-identical: position effect,astra62_medium PERF obs,0.0
+S2,Near-identical: position effect,astra62_medium REP pred,0.7741368220211831
+S2,Near-identical: position effect,astra62_medium REP obs,0.0833333333333333
+S2,Near-identical: position effect,haiku55_off PERF pred,0.2036347888054
+S2,Near-identical: position effect,haiku55_off PERF obs,0.5
+S2,Near-identical: position effect,haiku55_off REP pred,0.183218939521819
+S2,Near-identical: position effect,haiku55_off REP obs,0.3333333333333333
+S2,Near-identical: position effect,sonnet55_off PERF pred,0.2194491414503206
+S2,Near-identical: position effect,sonnet55_off PERF obs,0.5833333333333334
+S2,Near-identical: position effect,sonnet55_off REP pred,0.156687468710352
+S2,Near-identical: position effect,sonnet55_off REP obs,0.3333333333333333
+S2,Near-identical: position effect,gemini38flash PERF pred,0.2068011760221308
+S2,Near-identical: position effect,gemini38flash PERF obs,0.0
+S2,Near-identical: position effect,gemini38flash REP pred,0.1670680723673322
+S2,Near-identical: position effect,gemini38flash REP obs,0.0
+S2,Strongly differentiated: position effect,gpt41mini PERF pred,0.1682076186550417
+S2,Strongly differentiated: position effect,gpt41mini PERF obs,0.125
+S2,Strongly differentiated: position effect,gpt41mini REP pred,0.4405600331028164
+S2,Strongly differentiated: position effect,gpt41mini REP obs,0.5625
+S2,Strongly differentiated: position effect,qwen25_7b PERF pred,0.5821596871079169
+S2,Strongly differentiated: position effect,qwen25_7b PERF obs,0.625
+S2,Strongly differentiated: position effect,qwen25_7b REP pred,0.7533456582085671
+S2,Strongly differentiated: position effect,qwen25_7b REP obs,0.6875
+S2,Strongly differentiated: position effect,luna_none PERF pred,0.4260241607922198
+S2,Strongly differentiated: position effect,luna_none PERF obs,0.5625
+S2,Strongly differentiated: position effect,luna_none REP pred,0.4225961931809452
+S2,Strongly differentiated: position effect,luna_none REP obs,0.5625
+S2,Strongly differentiated: position effect,luna_medium PERF pred,0.337250140051277
+S2,Strongly differentiated: position effect,luna_medium PERF obs,0.125
+S2,Strongly differentiated: position effect,luna_medium REP pred,0.3413492949043082
+S2,Strongly differentiated: position effect,luna_medium REP obs,-0.0625
+S2,Strongly differentiated: position effect,sol62_medium PERF pred,0.0108347928351248
+S2,Strongly differentiated: position effect,sol62_medium PERF obs,0.0625
+S2,Strongly differentiated: position effect,sol62_medium REP pred,-0.0001016760530285
+S2,Strongly differentiated: position effect,sol62_medium REP obs,-0.0625
+S2,Strongly differentiated: position effect,astra62_medium PERF pred,0.0796540097094699
+S2,Strongly differentiated: position effect,astra62_medium PERF obs,-0.0625
+S2,Strongly differentiated: position effect,astra62_medium REP pred,0.1786529324861516
+S2,Strongly differentiated: position effect,astra62_medium REP obs,0.25
+S2,Strongly differentiated: position effect,haiku55_off PERF pred,0.096787074592865
+S2,Strongly differentiated: position effect,haiku55_off PERF obs,0.0
+S2,Strongly differentiated: position effect,haiku55_off REP pred,0.0950505779037353
+S2,Strongly differentiated: position effect,haiku55_off REP obs,-0.0625
+S2,Strongly differentiated: position effect,sonnet55_off PERF pred,0.1878639987666599
+S2,Strongly differentiated: position effect,sonnet55_off PERF obs,0.0
+S2,Strongly differentiated: position effect,sonnet55_off REP pred,0.1054227891945757
+S2,Strongly differentiated: position effect,sonnet55_off REP obs,-0.125
+S2,Strongly differentiated: position effect,gemini38flash PERF pred,0.0116126699906463
+S2,Strongly differentiated: position effect,gemini38flash PERF obs,0.0625
+S2,Strongly differentiated: position effect,gemini38flash REP pred,0.0012410206875007
+S2,Strongly differentiated: position effect,gemini38flash REP obs,0.0

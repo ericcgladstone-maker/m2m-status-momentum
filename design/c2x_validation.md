@@ -1,0 +1,51 @@
+# C2X harness validation (offline)
+
+- PASS requests, roles, display order identical to source 0 mismatches
+- PASS all ASSIGN-S0 two-candidate 
+- PASS repeat block = 96 exact copies 
+- PASS both display orders for every paired history 408 histories
+- PASS table row order = candidates order 
+- PASS payload carries original messages exactly [sonnet55_think] 
+- PASS payload carries original messages exactly [sonnet55_off] 
+- PASS payload carries original messages exactly [haiku55_off] 
+- PASS payload carries original messages exactly [luna_none] 
+- PASS payload carries original messages exactly [luna_medium] 
+- PASS payload carries original messages exactly [sol62_medium] 
+- PASS payload carries original messages exactly [astra62_medium] 
+- PASS payload carries original messages exactly [gemini38flash] 
+- PASS payload carries original messages exactly [qwen25_7b] 
+- PASS mock full run all ok, no thinking leak [sonnet55_think] {'ok': 1008}
+- PASS recorded value matches answer text [sonnet55_think] 
+- PASS mock full run all ok, no thinking leak [sonnet55_off] {'ok': 1008}
+- PASS recorded value matches answer text [sonnet55_off] 
+- PASS mock full run all ok, no thinking leak [haiku55_off] {'ok': 1008}
+- PASS recorded value matches answer text [haiku55_off] 
+- PASS mock full run all ok, no thinking leak [luna_none] {'ok': 1008}
+- PASS recorded value matches answer text [luna_none] 
+- PASS mock full run all ok, no thinking leak [luna_medium] {'ok': 1008}
+- PASS recorded value matches answer text [luna_medium] 
+- PASS mock full run all ok, no thinking leak [sol62_medium] {'ok': 1008}
+- PASS recorded value matches answer text [sol62_medium] 
+- PASS mock full run all ok, no thinking leak [astra62_medium] {'ok': 1008}
+- PASS recorded value matches answer text [astra62_medium] 
+- PASS mock full run all ok, no thinking leak [gemini38flash] {'ok': 1008}
+- PASS recorded value matches answer text [gemini38flash] 
+- PASS mock full run all ok, no thinking leak [qwen25_7b] {'ok': 1008}
+- PASS recorded value matches answer text [qwen25_7b] 
+- PASS timeout charged worst case then retried 
+- PASS 429 unbilled then retried 
+- PASS 529 overloaded unbilled 
+- PASS 400 is fatal, no response 
+- PASS unreadable body charged worst case 
+- PASS wrong model stops run, logged 
+- PASS dated snapshot accepted, then a different identifier stops the run 
+- PASS refusal -> no_choice, one re-ask 
+- PASS truncation -> no_choice twice, kept, not converted 
+- PASS 5 consecutive transport failures stop the run 
+- PASS budget stops before send; spent <= budget 
+- PASS resume sends nothing already answered 
+- PASS interrupted attempt charged worst case 
+- PASS foreign log refused 
+- PASS pilot = 2 per component x record (non-repeat) {('R', 'REP'): 2, ('Q', 'PERF'): 2, ('R', 'PERF'): 2, ('Q', 'REP'): 2, ('E', 'REP'): 2, ('E', 'PERF'): 2, ('MA', 'PERF'): 2, ('MA', 'REP'): 2}
+
+47 passed, 0 failed.

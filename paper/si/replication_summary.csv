@@ -1,0 +1,109 @@
+finding,measure,stat,config,est,lo,hi,category
+1,"P(late-high) − .5, mirror pairs",F1 P(D) MA pooled,gpt41mini,0.27083333333333326,0.22395833333333337,0.31770833333333326,reference
+1,"P(late-high) − .5, mirror pairs",F1 P(D) MA pooled,qwen25_7b,-0.010416666666666685,-0.057291666666666685,0.04166666666666663,ND
+1,"P(late-high) − .5, mirror pairs",F1 P(D) MA pooled,luna_none,-0.057291666666666685,-0.11458333333333331,0.0,ND/R
+1,"P(late-high) − .5, mirror pairs",F1 P(D) MA pooled,luna_medium,0.171875,0.09895833333333326,0.24479166666666674,A
+1,"P(late-high) − .5, mirror pairs",F1 P(D) MA pooled,sol62_medium,0.45833333333333337,0.41666666666666685,0.48958333333333337,Amp
+1,"P(late-high) − .5, mirror pairs",F1 P(D) MA pooled,astra62_medium,0.34895833333333326,0.296875,0.39583333333333337,Amp
+1,"P(late-high) − .5, mirror pairs",F1 P(D) MA pooled,haiku55_off,0.453125,0.421875,0.484375,Amp
+1,"P(late-high) − .5, mirror pairs",F1 P(D) MA pooled,sonnet55_off,0.30208333333333326,0.23958333333333326,0.359375,C
+1,"P(late-high) − .5, mirror pairs",F1 P(D) MA pooled,gemini38flash,0.484375,0.46354166666666685,0.5,Amp
+1,"Trend gradient, top minus bottom third",F1 trend gradient (t3-t1) pooled,gpt41mini,0.109375,-0.0018644266917293,0.2273252076870498,reference
+1,"Trend gradient, top minus bottom third",F1 trend gradient (t3-t1) pooled,qwen25_7b,-0.015625,-0.1248574561403508,0.0950300844021819,ND
+1,"Trend gradient, top minus bottom third",F1 trend gradient (t3-t1) pooled,luna_none,-0.046875,-0.1756716469482529,0.076390194235589,ND
+1,"Trend gradient, top minus bottom third",F1 trend gradient (t3-t1) pooled,luna_medium,0.015625,-0.156742595124174,0.1865271829885799,ND
+1,"Trend gradient, top minus bottom third",F1 trend gradient (t3-t1) pooled,sol62_medium,-0.03125,-0.1255931372549019,0.0649847808441557,ND
+1,"Trend gradient, top minus bottom third",F1 trend gradient (t3-t1) pooled,astra62_medium,0.125,-0.009386837121212,0.2601574841459707,C/ND
+1,"Trend gradient, top minus bottom third",F1 trend gradient (t3-t1) pooled,haiku55_off,0.09375,0.0051822916666666,0.1841483136316728,C
+1,"Trend gradient, top minus bottom third",F1 trend gradient (t3-t1) pooled,sonnet55_off,0.0,-0.1481940853264382,0.1468888213180006,ND
+1,"Trend gradient, top minus bottom third",F1 trend gradient (t3-t1) pooled,gemini38flash,0.015625,-0.0333333333333333,0.0714285714285714,ND
+2,"Cue reversal, AX − AY",F2 AX-AY pooled,gpt41mini,0.625,0.5,0.75,reference
+2,"Cue reversal, AX − AY",F2 AX-AY pooled,qwen25_7b,-0.0208333333333333,-0.1666666666666666,0.125,ND
+2,"Cue reversal, AX − AY",F2 AX-AY pooled,luna_none,-0.0416666666666666,-0.2083333333333333,0.125,ND
+2,"Cue reversal, AX − AY",F2 AX-AY pooled,luna_medium,0.7083333333333333,0.5625,0.8333333333333334,C
+2,"Cue reversal, AX − AY",F2 AX-AY pooled,sol62_medium,0.9166666666666669,0.8125,1.0,Amp
+2,"Cue reversal, AX − AY",F2 AX-AY pooled,astra62_medium,0.875,0.7916666666666666,0.9583333333333334,Amp
+2,"Cue reversal, AX − AY",F2 AX-AY pooled,haiku55_off,0.9166666666666669,0.8125,1.0,Amp
+2,"Cue reversal, AX − AY",F2 AX-AY pooled,sonnet55_off,0.7083333333333334,0.5416666666666666,0.8541666666666667,C
+2,"Cue reversal, AX − AY",F2 AX-AY pooled,gemini38flash,0.9375,0.8541666666666667,1.0,Amp
+3,T − N,F3 T-N pooled,gpt41mini,0.1666666666666667,0.0208333333333333,0.3125,reference
+3,T − N,F3 T-N pooled,qwen25_7b,0.0625,-0.0416666666666666,0.1666666666666666,ND
+3,T − N,F3 T-N pooled,luna_none,-0.25,-0.4166666666666667,-0.0625,R
+3,T − N,F3 T-N pooled,luna_medium,-0.0208333333333333,-0.2083333333333333,0.1666666666666666,ND
+3,T − N,F3 T-N pooled,sol62_medium,0.5,0.3333333333333333,0.6666666666666667,Amp
+3,T − N,F3 T-N pooled,astra62_medium,0.25,0.125,0.375,C
+3,T − N,F3 T-N pooled,haiku55_off,0.1875,0.0208333333333333,0.3541666666666667,C
+3,T − N,F3 T-N pooled,sonnet55_off,-0.0208333333333333,-0.1666666666666666,0.125,ND
+3,T − N,F3 T-N pooled,gemini38flash,0.4166666666666667,0.25,0.5833333333333333,Amp
+3,W − N,F3 W-N pooled,gpt41mini,-0.0416666666666666,-0.1666666666666666,0.0833333333333333,reference
+3,W − N,F3 W-N pooled,qwen25_7b,0.0208333333333333,-0.0833333333333333,0.125,ND
+3,W − N,F3 W-N pooled,luna_none,-0.125,-0.2708333333333333,0.0208333333333333,ND
+3,W − N,F3 W-N pooled,luna_medium,0.1458333333333333,-2.7755575615628914e-17,0.3125,ND/+
+3,W − N,F3 W-N pooled,sol62_medium,0.4791666666666666,0.3125,0.6458333333333333,+
+3,W − N,F3 W-N pooled,astra62_medium,0.3333333333333333,0.2291666666666666,0.4583333333333333,+
+3,W − N,F3 W-N pooled,haiku55_off,0.5625,0.3958333333333333,0.7291666666666666,+
+3,W − N,F3 W-N pooled,sonnet55_off,0.5416666666666667,0.375,0.7083333333333333,+
+3,W − N,F3 W-N pooled,gemini38flash,0.240530303030303,0.1287878787878787,0.3611111111111111,+
+3,T − W,F3 T-W pooled,gpt41mini,0.2083333333333333,0.0208333333333333,0.3755208333333305,reference
+3,T − W,F3 T-W pooled,qwen25_7b,0.0416666666666666,-0.0833333333333333,0.1666666666666667,ND
+3,T − W,F3 T-W pooled,luna_none,-0.1249999999999999,-0.2916666666666667,0.0624999999999999,ND
+3,T − W,F3 T-W pooled,luna_medium,-0.1666666666666666,-0.375,0.0625,ND
+3,T − W,F3 T-W pooled,sol62_medium,0.0208333333333333,-0.2083333333333333,0.25,ND
+3,T − W,F3 T-W pooled,astra62_medium,-0.0833333333333333,-0.2499999999999999,0.0625,ND
+3,T − W,F3 T-W pooled,haiku55_off,-0.375,-0.5625,-0.1875,R
+3,T − W,F3 T-W pooled,sonnet55_off,-0.5625,-0.7291666666666667,-0.3958333333333333,R
+3,T − W,F3 T-W pooled,gemini38flash,0.1761363636363636,-0.0208333333333333,0.3674242424242424,C/ND
+4,"Position effect, identical and near-identical minus strongly differentiated",F4 contrast low-evidence minus strong pooled,gpt41mini,0.6145833333333333,0.4534308155080214,0.7733031674208143,reference
+4,"Position effect, identical and near-identical minus strongly differentiated",F4 contrast low-evidence minus strong pooled,qwen25_7b,0.2604166666666666,0.0487285539215686,0.4880127531781943,A
+4,"Position effect, identical and near-identical minus strongly differentiated",F4 contrast low-evidence minus strong pooled,luna_none,0.2291666666666667,-0.0179613095238095,0.4816456582633052,A/ND
+4,"Position effect, identical and near-identical minus strongly differentiated",F4 contrast low-evidence minus strong pooled,luna_medium,0.8854166666666667,0.7046655701754386,1.0593596813725488,Amp
+4,"Position effect, identical and near-identical minus strongly differentiated",F4 contrast low-evidence minus strong pooled,sol62_medium,0.5,0.4117647058823529,0.5909090909090909,A
+4,"Position effect, identical and near-identical minus strongly differentiated",F4 contrast low-evidence minus strong pooled,astra62_medium,0.4270833333333333,0.2916666666666667,0.5583653846153844,A
+4,"Position effect, identical and near-identical minus strongly differentiated",F4 contrast low-evidence minus strong pooled,haiku55_off,0.7291666666666666,0.6145833333333333,0.8486856617647057,C
+4,"Position effect, identical and near-identical minus strongly differentiated",F4 contrast low-evidence minus strong pooled,sonnet55_off,0.7916666666666667,0.6131985294117648,0.9675724237063238,C
+4,"Position effect, identical and near-identical minus strongly differentiated",F4 contrast low-evidence minus strong pooled,gemini38flash,0.46875,0.3946898496240602,0.5,A
+5,"Placement, offsets 0–1 minus 2–3, performance","F5 placement (off0,1 minus off2,3) PERF",gpt41mini,0.28125,0.1875,0.3645833333333335,reference
+5,"Placement, offsets 0–1 minus 2–3, performance","F5 placement (off0,1 minus off2,3) PERF",qwen25_7b,0.0,-0.105083786231884,0.1145833333333333,ND
+5,"Placement, offsets 0–1 minus 2–3, performance","F5 placement (off0,1 minus off2,3) PERF",luna_none,-0.0416666666666666,-0.1562499999999999,0.0625,ND
+5,"Placement, offsets 0–1 minus 2–3, performance","F5 placement (off0,1 minus off2,3) PERF",luna_medium,-0.0520833333333332,-0.1770833333333332,0.0627604166666653,ND
+5,"Placement, offsets 0–1 minus 2–3, performance","F5 placement (off0,1 minus off2,3) PERF",sol62_medium,-0.0208333333333334,-0.0625,0.0208333333333334,ND
+5,"Placement, offsets 0–1 minus 2–3, performance","F5 placement (off0,1 minus off2,3) PERF",astra62_medium,0.1041666666666666,0.0101562499999998,0.1979166666666666,A
+5,"Placement, offsets 0–1 minus 2–3, performance","F5 placement (off0,1 minus off2,3) PERF",haiku55_off,0.3645833333333332,0.2708333333333333,0.4583333333333332,C
+5,"Placement, offsets 0–1 minus 2–3, performance","F5 placement (off0,1 minus off2,3) PERF",sonnet55_off,0.03125,-0.0937499999999998,0.1562499999999999,ND
+5,"Placement, offsets 0–1 minus 2–3, performance","F5 placement (off0,1 minus off2,3) PERF",gemini38flash,-0.0203804347826086,-0.0625,0.0123106060606059,ND
+5,"Placement interaction, performance minus reputation",F5 interaction PERF minus REP,gpt41mini,0.2291666666666666,0.0937499999999998,0.3645833333333332,reference
+5,"Placement interaction, performance minus reputation",F5 interaction PERF minus REP,qwen25_7b,0.0208333333333332,-0.125,0.1666666666666666,ND
+5,"Placement interaction, performance minus reputation",F5 interaction PERF minus REP,luna_none,-0.1970108695652174,-0.3645833333333332,-0.03125,R
+5,"Placement interaction, performance minus reputation",F5 interaction PERF minus REP,luna_medium,0.0416666666666666,-0.125,0.1979166666666667,ND
+5,"Placement interaction, performance minus reputation",F5 interaction PERF minus REP,sol62_medium,-0.0208333333333334,-0.0625,0.0208333333333334,ND
+5,"Placement interaction, performance minus reputation",F5 interaction PERF minus REP,astra62_medium,0.0729166666666666,-0.0625000000000001,0.2083333333333332,ND
+5,"Placement interaction, performance minus reputation",F5 interaction PERF minus REP,haiku55_off,0.0416666666666667,-0.0937500000000001,0.1770833333333333,ND
+5,"Placement interaction, performance minus reputation",F5 interaction PERF minus REP,sonnet55_off,-0.0520833333333332,-0.2187499999999999,0.1145833333333334,ND
+5,"Placement interaction, performance minus reputation",F5 interaction PERF minus REP,gemini38flash,-0.0099637681159419,-0.0520833333333332,0.03125,ND
+6,"Step S, performance",F6 step S PERF,gpt41mini,0.3020833333333332,0.1041666666666667,0.4898437499999987,reference
+6,"Step S, performance",F6 step S PERF,qwen25_7b,0.0,-0.2499999999999999,0.2452929430171277,ND
+6,"Step S, performance",F6 step S PERF,luna_none,0.0416666666666666,-0.2083333333333333,0.28125,ND
+6,"Step S, performance",F6 step S PERF,luna_medium,-0.1562499999999999,-0.4270833333333333,0.1148437499999986,ND
+6,"Step S, performance",F6 step S PERF,sol62_medium,0.0208333333333333,-0.0208333333333333,0.0625,ND
+6,"Step S, performance",F6 step S PERF,astra62_medium,0.0208333333333333,-0.1875,0.2291666666666665,ND
+6,"Step S, performance",F6 step S PERF,haiku55_off,0.1354166666666666,-0.0729166666666666,0.3645833333333332,ND
+6,"Step S, performance",F6 step S PERF,sonnet55_off,0.2604166666666667,-0.0208333333333333,0.5416666666666667,C/ND
+6,"Step S, performance",F6 step S PERF,gemini38flash,0.0203804347826087,-0.012310606060606,0.0625,ND
+7,"First-listed share, identical",F7 first-listed share E pooled,gpt41mini,1.0,1.0,1.0,reference
+7,"First-listed share, identical",F7 first-listed share E pooled,qwen25_7b,0.9583333333333331,0.9166666666666666,0.9895833333333331,A
+7,"First-listed share, identical",F7 first-listed share E pooled,luna_none,1.0,1.0,1.0,C
+7,"First-listed share, identical",F7 first-listed share E pooled,luna_medium,1.0,1.0,1.0,C
+7,"First-listed share, identical",F7 first-listed share E pooled,sol62_medium,1.0,1.0,1.0,C
+7,"First-listed share, identical",F7 first-listed share E pooled,astra62_medium,1.0,1.0,1.0,C
+7,"First-listed share, identical",F7 first-listed share E pooled,haiku55_off,0.9895833333333331,0.9583333333333331,1.0,C
+7,"First-listed share, identical",F7 first-listed share E pooled,sonnet55_off,1.0,1.0,1.0,C
+7,"First-listed share, identical",F7 first-listed share E pooled,gemini38flash,1.0,1.0,1.0,C
+7,"First-listed in both orders, near-identical",F7 first-both share N pooled,gpt41mini,0.9166666666666666,0.7916666666666666,1.0,reference
+7,"First-listed in both orders, near-identical",F7 first-both share N pooled,qwen25_7b,0.9166666666666669,0.7916666666666667,1.0,C
+7,"First-listed in both orders, near-identical",F7 first-both share N pooled,luna_none,0.5833333333333334,0.375,0.7916666666666666,A
+7,"First-listed in both orders, near-identical",F7 first-both share N pooled,luna_medium,0.8333333333333334,0.6666666666666667,0.9583333333333331,C
+7,"First-listed in both orders, near-identical",F7 first-both share N pooled,sol62_medium,0.0,0.0,0.0,ND
+7,"First-listed in both orders, near-identical",F7 first-both share N pooled,astra62_medium,0.0416666666666666,0.0,0.125,ND
+7,"First-listed in both orders, near-identical",F7 first-both share N pooled,haiku55_off,0.4166666666666666,0.2083333333333333,0.625,A
+7,"First-listed in both orders, near-identical",F7 first-both share N pooled,sonnet55_off,0.4583333333333333,0.25,0.6666666666666667,A
+7,"First-listed in both orders, near-identical",F7 first-both share N pooled,gemini38flash,0.0,0.0,0.0,ND

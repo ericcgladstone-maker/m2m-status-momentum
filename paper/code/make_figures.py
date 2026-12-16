@@ -121,8 +121,8 @@ def fig1():
                 return C.records_by_role(e), e["pair_id"]
         raise KeyError(cell)
     sub = gs[0, 1:].subgridspec(1, 2, wspace=0.18)
-    for k, (cell, ttl) in enumerate([("AY", "AY: trend, peak, recent level favor Y"),
-                                     ("AX", "AX: the same cues favor X")]):
+    for k, (cell, ttl) in enumerate([("AY", "AY: three properties with Y"),
+                                     ("AX", "AX: three properties with X")]):
         rr2, pid2 = first_pair(cell)
         axb = fig.add_subplot(sub[0, k])
         axb.plot(blocks, rr2["X"], "-o", color=BLUE, ms=2.6, lw=1.3, label="X: final move up")
@@ -216,7 +216,7 @@ def fig2():
     ax.set_xlim(0.3, 1.02)
     ax.set_xlabel("Share choosing the late-high record")
     ax.set_title("Mirror pairs with equal mean and final value", loc="left", color=INK)
-    ax.legend(frameon=False, loc="upper left", handletextpad=0.2, borderaxespad=0.1)
+    ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=2, handletextpad=0.2, borderaxespad=0.1)
     ax.grid(axis="x", color=GRID, lw=0.5)
     panel_label(ax, "A")
 
@@ -237,12 +237,12 @@ def fig2():
         log("2", "B", f"P(X) AY pooled {c}", pay[c]); log("2", "B", f"P(X) AX pooled {c}", pax[c])
         log("2", "B", f"AX-AY pooled {c}", e)
     ax.text(1.06, -0.9, "AX − AY", ha="left", va="center", fontsize=6.3, color=INK2, transform=ax.get_yaxis_transform())
-    ax.scatter([], [], s=12, color=ORANGE, label="AY: cues favor Y")
-    ax.scatter([], [], s=12, color=BLUE, label="AX: cues favor X")
+    ax.scatter([], [], s=12, color=ORANGE, label="AY: Y has the three properties")
+    ax.scatter([], [], s=12, color=BLUE, label="AX: X has the three properties")
     ax.axvline(0.5, color=INK2, lw=0.7, ls=(0, (3, 2)))
     ax.set_xlim(-0.02, 1.02)
     ax.set_xlabel("Share choosing X, the record whose final move rises")
-    ax.set_title("Reversing trend, peak timing, and recent level", loc="left", color=INK)
+    ax.set_title("Choice in AY and AX", loc="left", color=INK)
     ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, -0.17), ncol=2, handletextpad=0.2, borderaxespad=0.1)
     ax.grid(axis="x", color=GRID, lw=0.5)
     panel_label(ax, "B")
@@ -351,10 +351,10 @@ def fig4():
     ax = fig.add_subplot(gs[0, 0])
     pos = sys_axis(ax, order)
     shade_immediate(ax, order)
-    for k, (cell, col, lab) in enumerate([("T", BLUE, "T: trend favors X, recent window favors Y"),
-                                           ("W", ORANGE, "W: recent window favors X, trend nearly equal")]):
+    for k, (cell, col, lab) in enumerate([("T", BLUE, "T: X has the greater slope, Y the higher recent level"),
+                                           ("W", ORANGE, "W: X has the higher recent level, slopes nearly equal")]):
         p = (C.est(f"P(X) {cell} PERF")["est"] + C.est(f"P(X) {cell} REP")["est"]) / 2
-        ax.scatter(p[order], pos + (k - 0.5) * 0.3, s=12, color=col, label=lab, zorder=3, edgecolor="white", linewidth=0.4)
+        ax.scatter(p[order], pos + (k - 0.5) * 0.3, s=13 if cell == "W" else 12, color=col, marker="o" if cell == "T" else "^", label=lab, zorder=3, edgecolor="white", linewidth=0.4)
         for c in order:
             log("4", "A", f"P(X) {cell} pooled {c}", p[c])
     ax.axvline(0.5, color=INK2, lw=0.7, ls=(0, (3, 2)))
@@ -413,7 +413,7 @@ def figS_gradient():
     for ax, c in zip(axes.flat, order):
         for rec in ("PERF", "REP"):
             v = [C.est(f"P(D) offset{k} {rec}").loc[c] for k in range(4)]
-            ax.plot(range(4), [x.est for x in v], "-o", color=REC_COLOR[rec], ms=2.6, lw=1.1,
+            ax.plot(range(4), [x.est for x in v], "-o" if rec == "PERF" else "-^", color=REC_COLOR[rec], ms=2.8, lw=1.1,
                     label="Performance" if rec == "PERF" else "Reputation")
             ax.fill_between(range(4), [x.lo for x in v], [x.hi for x in v], color=REC_COLOR[rec], alpha=0.12, lw=0)
             for k, x in enumerate(v):
@@ -424,7 +424,7 @@ def figS_gradient():
         ax.set_xticks(range(4))
         ax.grid(axis="y", color=GRID, lw=0.5)
     axes[0, 0].legend(frameon=False, loc="lower left")
-    fig.supxlabel("Offset of the differing stretch from the final block", fontsize=7)
+    fig.supxlabel("Core offset (11 minus the final block of the core)", fontsize=7)
     fig.supylabel("Share choosing the late-high record", fontsize=7)
     save(fig, "FigureS1_placement_gradient")
 
@@ -441,7 +441,7 @@ def figS_benchmark():
         ax.plot([lo, 1.02], [lo, 1.02], color=INK2, lw=0.7, ls=(0, (3, 2)))
         for _, r in b.iterrows():
             degenerate = r.config == "astra62_medium" and r.record == "REP"
-            ax.scatter(r[p], r[o], s=12, color=REC_COLOR[r.record], marker="x" if degenerate else "o",
+            ax.scatter(r[p], r[o], s=12, color=REC_COLOR[r.record], marker="x" if degenerate else ("o" if r.record == "PERF" else "^"),
                        edgecolor="white" if not degenerate else None, linewidth=0.4 if not degenerate else 0.8, zorder=3)
             log("S2", t, f"{r.config} {r.record} pred", r[p]); log("S2", t, f"{r.config} {r.record} obs", r[o])
         ax.set_xlim(lo, 1.02); ax.set_ylim(lo, 1.02)
@@ -449,7 +449,7 @@ def figS_benchmark():
         ax.set_title(t, loc="left", color=INK)
         ax.grid(color=GRID, lw=0.5)
     axes[0].set_ylabel("Observed")
-    axes[0].scatter([], [], color=BLUE, s=12, label="Performance"); axes[0].scatter([], [], color=ORANGE, s=12, label="Reputation")
+    axes[0].scatter([], [], color=BLUE, s=12, marker="o", label="Performance"); axes[0].scatter([], [], color=ORANGE, s=12, marker="^", label="Reputation")
     axes[0].legend(frameon=False, loc="lower right")
     save(fig, "FigureS2_constant_weight_benchmark")
 

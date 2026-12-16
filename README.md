@@ -39,6 +39,7 @@ python3 code/c2x_reconcile.py            # observed minus predicted for the pros
 cd paper/code
 python3 agreement_near_identical.py
 python3 replication_summary.py
+python3 placement_core_bootstrap.py   # post hoc sensitivity: cores resampled with all four placements
 python3 make_tables.py
 python3 make_figures.py
 python3 check_figures.py

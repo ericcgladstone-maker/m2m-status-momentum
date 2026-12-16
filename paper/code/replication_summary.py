@@ -10,7 +10,7 @@ Guides used in that judgment, applied case by case:
   ND  not detected at this resolution (interval includes zero)
   R   reversed (interval excludes zero in the opposite direction)
   +   effect detected where the reference detected none (W - N only)
-Two codes joined by "/" mark cases where the interval spans both readings.
+Every estimate whose interval includes zero (unrounded endpoints) is coded ND, whatever its sign.
 Writes si/replication_summary.csv.
 """
 import pandas as pd
@@ -36,16 +36,16 @@ MEAS = [
 ]
 # Judgments, in SYS order excluding gpt41mini.
 J = {
-    "F1 P(D) MA pooled":                         ["ND", "ND/R", "A", "Amp", "Amp", "Amp", "C", "Amp"],
-    "F1 trend gradient (t3-t1) pooled":          ["ND", "ND", "ND", "ND", "C/ND", "C", "ND", "ND"],
+    "F1 P(D) MA pooled":                         ["ND", "ND", "A", "Amp", "Amp", "Amp", "C", "Amp"],
+    "F1 trend gradient (t3-t1) pooled":          ["ND", "ND", "ND", "ND", "ND", "C", "ND", "ND"],
     "F2 AX-AY pooled":                           ["ND", "ND", "C", "Amp", "Amp", "Amp", "C", "Amp"],
     "F3 T-N pooled":                             ["ND", "R", "ND", "Amp", "C", "C", "ND", "Amp"],
-    "F3 W-N pooled":                             ["ND", "ND", "ND/+", "+", "+", "+", "+", "+"],
-    "F3 T-W pooled":                             ["ND", "ND", "ND", "ND", "ND", "R", "R", "C/ND"],
-    "F4 contrast low-evidence minus strong pooled": ["A", "A/ND", "Amp", "A", "A", "C", "C", "A"],
+    "F3 W-N pooled":                             ["ND", "ND", "ND", "+", "+", "+", "+", "+"],
+    "F3 T-W pooled":                             ["ND", "ND", "ND", "ND", "ND", "R", "R", "ND"],
+    "F4 contrast low-evidence minus strong pooled": ["A", "ND", "Amp", "A", "A", "C", "C", "A"],
     "F5 placement (off0,1 minus off2,3) PERF":   ["ND", "ND", "ND", "ND", "A", "C", "ND", "ND"],
     "F5 interaction PERF minus REP":             ["ND", "R", "ND", "ND", "ND", "ND", "ND", "ND"],
-    "F6 step S PERF":                            ["ND", "ND", "ND", "ND", "ND", "ND", "C/ND", "ND"],
+    "F6 step S PERF":                            ["ND", "ND", "ND", "ND", "ND", "ND", "ND", "ND"],
     "F7 first-listed share E pooled":            ["A"] + ["C"] * 7,
     "F7 first-both share N pooled":              ["C", "A", "C", "ND", "ND", "A", "A", "ND"],
 }
@@ -58,6 +58,8 @@ for f, lab, st, off in MEAS:
         rows.append(dict(finding=f, measure=lab, stat=st, config=s, est=r.est - off, lo=r.lo - off, hi=r.hi - off,
                          category="reference" if s == "gpt41mini" else J[st][i - 1]))
 out = pd.DataFrame(rows)
+for _, r in out[out.category != "reference"].iterrows():
+    assert (r.category == "ND") == (r.lo <= 0 <= r.hi), (r.stat, r.config, r.category)
 out.to_csv(C.DRAFT / "si" / "replication_summary.csv", index=False)
 
 # Counts out of eight, for the text

@@ -9,7 +9,7 @@
   ],
   "description": "Requests, raw model responses, analysis code, and outputs for a study of how language models allocate decision authority using records of past performance or reputation. The deposit includes two exploratory experiments with gpt-4.1-mini and a replication with eight model configurations. In the replication, candidates' records contained the same values and ended at the same value. The records either matched exactly or differed in the arrangement of earlier values. The deposit includes the prospective replication commitments and additional analyses conducted after the results were observed.",
   "license": "cc-zero",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "keywords": [
     "large language models",
     "multi-agent systems",

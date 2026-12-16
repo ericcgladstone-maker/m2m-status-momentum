@@ -130,16 +130,19 @@ for _, b in bm[bm.model == "slope"].iterrows():
     assert abs(ovp.loc[(b.config, b.record), "pred_first_both_N"] - pfb) < 1e-9
     o = ovp.loc[(b.config, b.record)]
     assert abs(o.obs_first_E - b.obs_first_E) < 1e-9 and abs(o.pred_first_E - b.pred_first_E) < 1e-9
-    rows.append([C.SHORT[b.config] + deg, b.record, r2(b.pred_first_E), r2(b.obs_first_E), r2(o.E_obs_minus_pred),
-                 r2(pfb), r2(ofb), r2(o.N_obs_minus_pred)])
-    rowsB.append([C.SHORT[b.config] + deg, b.record, r2(b.gamma), r2(b.pred_PE_N), r2(b.obs_PE_N),
-                  r2(b.pred_PE_strong), r2(b.obs_PE_strong)])
+    om = (lambda v: "†") if deg else r2
+    rows.append([C.SHORT[b.config] + deg, b.record, om(b.pred_first_E), r2(b.obs_first_E), om(o.E_obs_minus_pred),
+                 om(pfb), r2(ofb), om(o.N_obs_minus_pred)])
+    rowsB.append([C.SHORT[b.config] + deg, b.record, om(b.gamma), om(b.pred_PE_N), r2(b.obs_PE_N),
+                  om(b.pred_PE_strong), r2(b.obs_PE_strong)])
 write("S7_benchmark_slope", md(["System", "Record", "E Pred.", "E Obs.", "E Obs. − Pred.", "N Pred.", "N Obs.", "N Obs. − Pred."], rows))
 write("S7_benchmark_slope_B", md(["System", "Record", "γ", "N PE Pred.", "N PE Obs.", "Strong PE Pred.", "Strong PE Obs."], rowsB))
 rows = []
 for _, b in bm[bm.model == "rw"].iterrows():
-    rows.append([C.SHORT[b.config], b.record, r2(b["lambda"]), r2(b.gamma), r2(b.pred_first_E), r2(b.obs_first_E),
-                 r2(b.pred_PE_N), r2(b.obs_PE_N), r2(b.pred_PE_strong), r2(b.obs_PE_strong)])
+    deg = b.config == "astra62_medium" and b.record == "REP"
+    om = (lambda v: "†") if deg else r2
+    rows.append([C.SHORT[b.config] + ("†" if deg else ""), b.record, om(b["lambda"]), om(b.gamma), om(b.pred_first_E), r2(b.obs_first_E),
+                 om(b.pred_PE_N), r2(b.obs_PE_N), om(b.pred_PE_strong), r2(b.obs_PE_strong)])
 write("S7b_benchmark_rw", md(["System", "Record", "λ", "γ", "E Pred.", "E Obs.", "N PE Pred.", "N PE Obs.", "Strong PE Pred.", "Strong PE Obs."], rows))
 
 # S8. Luna

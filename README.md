@@ -1,19 +1,18 @@
-# Data and code: historical evidence and presentation order in language-model agent selection
+# Data and code for Historical evidence and presentation order in the allocation of authority by language models
 
-**Paper:** Historical evidence and presentation order in the allocation of authority by language models
 **Author:** Eric Gladstone (ORCID 0000-0003-4393-050X)
 
-In each request, a language model saw the 11-block performance or reputation records of two agents and chose which agent should make a group's final decision. The two records contained the same values and ended at the same value. They were either identical or differed in the arrangement of the earlier values, and each distinguishable pair was shown in both display orders. The experiments measure how far the choice followed the arrangement of the record and how far it followed display order.
+The study examines how language models use records of past performance or reputation when choosing which of two agents should have authority to make a group's final decision.
 
-The repository holds three experiments:
+In the replication, each request presented two 11-block records with the same values and the same final result. The records were either identical or differed in the arrangement of earlier values. Distinguishable pairs appeared in both display orders. The exploratory experiments included additional decisions, record configurations, and forecasting tasks.
 
 | Experiment | System | Requests | Status |
 |---|---|---|---|
 | C2 | gpt-4.1-mini-2025-04-14, temperature 0 | 7,344 | exploratory |
 | C2F | gpt-4.1-mini-2025-04-14, temperature 0 | 720 | exploratory, follow-up separating temporal cues |
-| C2X | eight configurations (see below) | 1,008 each | replication, analyses committed before data collection |
+| C2X | eight configurations (see below) | 1,008 each | replication with prospective analysis commitments and additional post hoc analyses |
 
-The C2X request set consists of original C2 and C2F requests, byte for byte, so every replication response can be compared with gpt-4.1-mini's response to the same prompt. The eight C2X configurations are qwen2.5:7b (local, temperature 0, seed 0), gpt-6-luna at reasoning effort none and medium, gpt-6.2-sol and gpt-6.2-astra at reasoning effort medium, claude-haiku-5-5 and claude-sonnet-5-5 with thinking off, and gemini-3.8-flash at thinking level medium. The prospective commitments, including an amendment made after the pilots and before any main-run request, are in `docs/C2X_prospective_commitments_2026-12-12.md` exactly as recorded.
+Each C2X configuration received 1,008 requests: 912 selected from C2 and C2F, and 96 unchanged repeats of those requests, interspersed in the execution order to measure response stability. The selected requests preserved the original prompts, agent labels, and display orders, permitting comparisons with gpt-4.1-mini on the same stimuli. The eight configurations are qwen2.5:7b (local, temperature 0, seed 0), gpt-6-luna at reasoning effort none and medium, gpt-6.2-sol and gpt-6.2-astra at reasoning effort medium, claude-haiku-5-5 and claude-sonnet-5-5 with thinking off, and gemini-3.8-flash at thinking level medium. The prospective commitments, including an amendment made after the pilots and before any main-run request, are in `docs/C2X_prospective_commitments_2026-12-12.md` exactly as recorded.
 
 ## Layout
 
@@ -27,9 +26,13 @@ The C2X request set consists of original C2 and C2F requests, byte for byte, so 
 
 ## Reproducing the results
 
-Python 3.9 with the packages in `requirements.txt`. From the repository root:
+The commands below regenerate the exploratory and replication estimates, model fits, supplementary tables, and figures from the archived manifests and response logs. They do not resend model requests. Use Python 3.9 in a Unix-compatible environment, such as Linux or macOS. Run the following commands from the repository root.
 
 ```
+python3 -m pip install -r requirements.txt
+python3 code/c2analysis.py --stage c2    # first exploratory experiment
+python3 code/c2f_analysis.py             # second exploratory experiment
+python3 code/c2_joint_models.py          # joint probit models for the exploratory data
 python3 code/c2x_analysis.py --fits      # replication estimates, contrasts, joint fits, benchmark predictions
 python3 code/c2x_bound.py                # composition of paired outcomes and the gpt-6-luna accounting
 python3 code/c2x_reconcile.py            # observed minus predicted for the prospective benchmark outcomes
@@ -41,13 +44,15 @@ python3 make_figures.py
 python3 check_figures.py
 ```
 
-No step requires an API key. Re-sending requests requires provider keys, which the execution code reads from environment variables (`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`) or from an optional `.env` file at the repository root. A local Ollama server is required for qwen2.5:7b. Hosted models change and retire, so re-sent requests may not reproduce the logged responses. The logs are the record of what each system returned.
+Generated table files keep their original identifiers, which do not always match the table numbers in the published SI. The correspondence is as follows: S1_systems, Table S1b. S13_c2_cells, Table S2. S13b_c2_contrasts, Table S3. S10_placement, Table S4. S11_joint_fits, Table S5. S7_benchmark_slope and S7_benchmark_slope_B, Table S6A and S6B. S7b_benchmark_rw, Table S7. S2_mirror, Table S8. S3_cue_rates, Table S9. S4_cue_contrasts, Table S10. S12_tw_contrasts, Table S11. S5_position, Table S12. S9_stability, Table S13. S6_composition, Table S14. S8b_luna_contrasts, Table S15. S8_luna_gamma, Table S16. S17_agreement, Table S17. S18_replication_central, Table S18. S19_replication_secondary, Table S19.
+
+Re-sending requests requires provider keys, which the execution code reads from environment variables (`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`) or from an optional `.env` file at the repository root. A local Ollama server is required for qwen2.5:7b. Hosted models change and retire, so re-sent requests may not reproduce the logged responses. The logs are the record of what each system returned.
 
 ## Notes
 
 - Each run log begins with SHA-256 hashes of the source files used. Three files differ from the hashed versions only in the path to the local key file (`c2x_transports.py`, `smrunner.py`) and in a docstring reference to a private file (`smparse.py`). No logic was changed.
-- The unit of analysis is the history: a stimulus with its record type and wording, shown in both display orders where the records differ. Intervals are cluster-bootstrap intervals over histories.
-- A history with a missing choice for a system is excluded from that system's history-level estimates (5 of 8,064 replication responses had no valid choice after one re-request).
+- The principal replication estimates use histories as the unit of analysis. A history comprises a pair of records, its record type, and its wording. Distinguishable records were presented in both orders. Identical pairs were presented once. The principal bootstrap resamples histories within component, record type, and cell. The agreement analysis resamples numerical pairs jointly across record types and display orders.
+- Five of 8,064 replication requests lacked a valid choice after one retry. Histories with a missing choice were excluded from the affected system's history-level estimates. Request-level model fits retained valid responses.
 
 ## License
 

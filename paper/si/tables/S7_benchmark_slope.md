@@ -1,4 +1,4 @@
-| System | Record | E Pred. | E Obs. | E Obs. − Pred. | N Pred. | N Obs. | N Obs. − Pred. |
+| System | Record | Identical Pred. | Identical Obs. | Identical Obs. − Pred. | Near-identical Pred. | Near-identical Obs. | Near-identical Obs. − Pred. |
 |---|---|---|---|---|---|---|---|
 | gpt-4.1-mini | PERF | .72 | 1.00 | .28 | .50 | .92 | .42 |
 | gpt-4.1-mini | REP | .85 | 1.00 | .15 | .71 | .92 | .21 |

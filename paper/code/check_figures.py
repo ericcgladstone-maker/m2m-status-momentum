@@ -74,42 +74,65 @@ def manifest_value(item):
     return None
 
 
+IND = list(csv.DictReader(open(DRAFT / "si" / "majority_verdict_independent.csv")))
+
+
+def majority_value(panel, item):
+    """Fig. 4 values from the independent recomputation (majority_verdict_independent.py), eight systems."""
+    near = [r for r in IND if r["n_systems"] == "8" and "near-identical" in r["set"]]
+    m = re.match(r"comparisons with (\d) choosing Y, Y (first|second)$", item)
+    if m:
+        col = "nY_Yfirst" if m.group(2) == "first" else "nY_Ysecond"
+        return float(sum(int(r[col]) == int(m.group(1)) for r in near))
+    m = re.match(r"agreement Y (first|second)$", item)
+    if m:
+        col = "nY_Yfirst" if m.group(1) == "first" else "nY_Ysecond"
+        return float(np.mean([(k * (k - 1) + (8 - k) * (7 - k)) / 2 / 28 for k in (int(r[col]) for r in near)]))
+    m = re.match(r"(near-identical|strongly differentiated) (kept|tie one|reversed first)$", item)
+    if m:
+        st = [r for r in IND if r["n_systems"] == "8" and m.group(1) in r["set"]]
+        return float(sum(r["cls"] == m.group(2).replace(" ", "_") for r in st))
+    return None
+
+
 def expected(fig, panel, item):
-    if fig == "1":
+    if fig in ("1", "S1"):
         return manifest_value(item)
-    if fig == "2" and panel == "A":
+    if fig == "3" and panel == "A":
         m = re.match(r"P\(D\) (PERF|REP|pooled)( lo| hi)? (\w+)$", item)
         b = (m.group(2) or "").strip()
         return float(EST[(m.group(3), f"F1 P(D) MA {m.group(1)}")][COL[b]])
-    if fig == "2" and panel == "B":
+    if fig == "3" and panel == "B":
         m = re.match(r"P\(X\) (AX|AY) pooled (\w+)$", item)
         if m:
             c = m.group(2)
             return (float(EST[(c, f"P(X) {m.group(1)} PERF")]["est"]) + float(EST[(c, f"P(X) {m.group(1)} REP")]["est"])) / 2
         m = re.match(r"AX-AY pooled (\w+)$", item)
         return float(EST[(m.group(1), "F2 AX-AY pooled")]["est"])
-    if fig == "3" and panel == "A":
+    if fig == "2" and panel == "A":
         m = re.match(r"(Identical|Near-identical|Strongly differentiated)( lo| hi)? (\w+)$", item)
         stat = {"Identical": "PE identical (E) | pooled", "Near-identical": "PE near-identical (N) | pooled",
                 "Strongly differentiated": "PE strong trend (MA top tertile) | pooled"}[m.group(1)]
         return float(REC[(m.group(3), stat)][COL[(m.group(2) or "").strip()]])
-    if fig == "3" and panel in "BC":
+    if fig == "2" and panel in "BC":
         m = re.match(r"(\w+) (N|strong) (content|first|second|PE)$", item)
         col = {"content": "content_consistent", "first": "first_both", "second": "second_both", "PE": "PE"}[m.group(3)]
         return float(DEC[(m.group(1), m.group(2))][col])
-    if fig == "4" and panel == "A":
+    if fig == "4":
+        return majority_value(panel, item)
+    if fig == "S4" and panel == "A":
         m = re.match(r"P\(X\) (T|W) pooled (\w+)$", item)
         c = m.group(2)
         return (float(EST[(c, f"P(X) {m.group(1)} PERF")]["est"]) + float(EST[(c, f"P(X) {m.group(1)} REP")]["est"])) / 2
-    if fig == "4" and panel == "B":
+    if fig == "S4" and panel == "B":
         m = re.match(r"T-W( lo| hi)? (\w+)$", item)
         return float(REC[(m.group(2), "T-W | pooled")][COL[(m.group(1) or "").strip()]])
-    if fig == "4" and panel == "C":
+    if fig == "S4" and panel == "C":
         m = re.match(r"(\w+ - \w+) (T-W|lo|hi)$", item)
         return float(RCON[(m.group(1), "T-W | pooled")][{"T-W": "est", "lo": "lo", "hi": "hi"}[m.group(2)]])
-    if fig == "S1":
-        return float(EST[(panel, item)]["est"])
     if fig == "S2":
+        return float(EST[(panel, item)]["est"])
+    if fig == "S3":
         m = re.match(r"(\w+) (PERF|REP) (pred|obs)$", item)
         r = BM[(m.group(1), m.group(2), "slope")]
         col = {"Identical: first-listed share": "first_E", "Near-identical: position effect": "PE_N",

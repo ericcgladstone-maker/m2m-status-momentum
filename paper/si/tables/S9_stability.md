@@ -1,4 +1,4 @@
-| System | Same choice on resent request | Same record across display orders | Agreement with gpt-4.1-mini: mirror pairs | Cue cells | Placement | Identical |
+| System | Repeat agreement | Same record in both listing orders | Agreement with gpt-4.1-mini: mirror pairs | Cue pairs | Placement | Identical |
 |---|---|---|---|---|---|---|
 | qwen2.5:7b | 1.00 | .25 | .64 | .69 | .69 | .96 |
 | gpt-6-luna (none) | .71 | .40 | .55 | .60 | .51 | 1.00 |

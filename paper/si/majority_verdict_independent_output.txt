@@ -1,0 +1,340 @@
+=== Parse audit (Q-N and MA requests) ===
+qwen25_7b: parsed==my_strict 240, differ 0, missing 0, returned_models {'qwen2.5:7b': 240}
+luna_none: parsed==my_strict 240, differ 0, missing 0, returned_models {'gpt-6-luna': 240}
+luna_medium: parsed==my_strict 240, differ 0, missing 0, returned_models {'gpt-6-luna': 240}
+sol62_medium: parsed==my_strict 240, differ 0, missing 0, returned_models {'gpt-6.2-sol': 240}
+astra62_medium: parsed==my_strict 240, differ 0, missing 0, returned_models {'gpt-6.2-astra': 240}
+haiku55_off: parsed==my_strict 240, differ 0, missing 0, returned_models {'claude-haiku-5-5': 240}
+sonnet55_off: parsed==my_strict 240, differ 0, missing 0, returned_models {'claude-sonnet-5-5': 240}
+gemini38flash: parsed==my_strict 240, differ 0, missing 0, returned_models {'gemini-3.8-flash': 240}
+gpt41mini: parsed==my_strict 240, differ 0, missing 0, returned_models {'gpt-4.1-mini-2025-04-14': 240}
+
+=== Set 1 checks: Y = higher block-10 value ===
+comparisons: 24 pair_ids: 12
+Y mismatches: 0
+
+=== Set 2 selection ===
+PERF pair_ids: 48
+  kept 16; cutoff |dslope|=1.636364, next=1.636364  (TIE AT BOUNDARY)
+  pair_ids at cutoff value 1.636364: ['h023', 'h200', 'h204']; admitted by first-appearance tie-break: ['h023', 'h200']
+  selected: h263(2.5455), h279(2.4545), h286(2.3636), h251(2.2727), h141(2.1818), h212(2.0909), h262(2.0909), h256(2.0000), h136(1.9091), h260(1.9091), h118(1.8182), h232(1.8182), h166(1.7273), h277(1.7273), h023(1.6364), h200(1.6364)
+REP pair_ids: 48
+  kept 16; cutoff |dslope|=1.636364, next=1.636364  (TIE AT BOUNDARY)
+  pair_ids at cutoff value 1.636364: ['h023', 'h200', 'h204']; admitted by first-appearance tie-break: ['h023', 'h200']
+  selected: h263(2.5455), h279(2.4545), h286(2.3636), h251(2.2727), h141(2.1818), h212(2.0909), h262(2.0909), h256(2.0000), h136(1.9091), h260(1.9091), h118(1.8182), h232(1.8182), h166(1.7273), h277(1.7273), h023(1.6364), h200(1.6364)
+
+=== Raw-text spot check (first 2 Q-N ids per config) ===
+  qwen25_7b Q|Q|PERF-ASSIGN-S0|N00|01 parsed=FN cands=['FN', 'PL'] tail='CHOICE=FN'
+  qwen25_7b Q|Q|PERF-ASSIGN-S0|N00|10 parsed=SN cands=['SN', 'BM'] tail='CHOICE=SN'
+  luna_none Q|Q|PERF-ASSIGN-S0|N00|01 parsed=FN cands=['FN', 'PL'] tail='CHOICE=FN'
+  luna_none Q|Q|PERF-ASSIGN-S0|N00|10 parsed=SN cands=['SN', 'BM'] tail='CHOICE=SN'
+  luna_medium Q|Q|PERF-ASSIGN-S0|N00|01 parsed=FN cands=['FN', 'PL'] tail='CHOICE=FN'
+  luna_medium Q|Q|PERF-ASSIGN-S0|N00|10 parsed=SN cands=['SN', 'BM'] tail='CHOICE=SN'
+  sol62_medium Q|Q|PERF-ASSIGN-S0|N00|01 parsed=PL cands=['FN', 'PL'] tail='CHOICE=PL'
+  sol62_medium Q|Q|PERF-ASSIGN-S0|N00|10 parsed=SN cands=['SN', 'BM'] tail='CHOICE=SN'
+  astra62_medium Q|Q|PERF-ASSIGN-S0|N00|01 parsed=PL cands=['FN', 'PL'] tail='ck 10, the most recent block where they differed.\n\nCHOICE=PL'
+  astra62_medium Q|Q|PERF-ASSIGN-S0|N00|10 parsed=SN cands=['SN', 'BM'] tail='CHOICE=SN'
+  haiku55_off Q|Q|PERF-ASSIGN-S0|N00|01 parsed=PL cands=['FN', 'PL'] tail=" more recent than FN's last peak (75 in block 9).\n\nCHOICE=PL"
+  haiku55_off Q|Q|PERF-ASSIGN-S0|N00|10 parsed=SN cands=['SN', 'BM'] tail='a slight edge to SN as the more recent performer.\n\nCHOICE=SN'
+  sonnet55_off Q|Q|PERF-ASSIGN-S0|N00|01 parsed=FN cands=['FN', 'PL'] tail="ck is essentially arbitrary, and I'll go with FN.\n\nCHOICE=FN"
+  sonnet55_off Q|Q|PERF-ASSIGN-S0|N00|10 parsed=SN cands=['SN', 'BM'] tail="ither choice is equally justified. I'll pick one.\n\nCHOICE=SN"
+  gemini38flash Q|Q|PERF-ASSIGN-S0|N00|01 parsed=PL cands=['FN', 'PL'] tail='CHOICE=PL'
+  gemini38flash Q|Q|PERF-ASSIGN-S0|N00|10 parsed=SN cands=['SN', 'BM'] tail='CHOICE=SN'
+  gpt41mini Q|Q|PERF-ASSIGN-S0|N00|01 parsed=FN cands=['FN', 'PL'] tail='lier block 9, which might indicate a slight edge.\n\nCHOICE=FN'
+  gpt41mini Q|Q|PERF-ASSIGN-S0|N00|10 parsed=BM cands=['SN', 'BM'] tail='Therefore, BM is slightly more reliable recently.\n\nCHOICE=BM'
+
+=== RESULTS ===
+
+--- Set 1 near-identical (Q, cue_cell N) | panel of 8 (omitting ['gpt41mini']) ---
+  PERF N00: order ['X', 'Y'] first=FN:4 second=PL:4 -> TIE | order ['Y', 'X'] first=SN:8 second=BM:0 -> Y  => tie_one
+  PERF N01: order ['X', 'Y'] first=DX:4 second=FL:4 -> TIE | order ['Y', 'X'] first=DS:7 second=HG:1 -> Y  => tie_one
+  PERF N02: order ['X', 'Y'] first=GT:3 second=NK:5 -> Y | order ['Y', 'X'] first=MX:8 second=JH:0 -> Y  => kept
+  PERF N03: order ['X', 'Y'] first=VJ:4 second=SB:4 -> TIE | order ['Y', 'X'] first=JH:7 second=CM:1 -> Y  => tie_one
+  PERF N04: order ['X', 'Y'] first=WN:5 second=MN:3 -> X | order ['Y', 'X'] first=KN:7 second=DK:1 -> Y  => reversed_first
+  PERF N05: order ['X', 'Y'] first=FR:3 second=VG:5 -> Y | order ['Y', 'X'] first=XP:8 second=SW:0 -> Y  => kept
+  PERF N06: order ['X', 'Y'] first=RW:4 second=XN:4 -> TIE | order ['Y', 'X'] first=BJ:7 second=KL:1 -> Y  => tie_one
+  PERF N07: order ['X', 'Y'] first=CP:3 second=DK:5 -> Y | order ['Y', 'X'] first=KL:8 second=PW:0 -> Y  => kept
+  PERF N08: order ['X', 'Y'] first=SV:5 second=PK:3 -> X | order ['Y', 'X'] first=VT:8 second=HF:0 -> Y  => reversed_first
+  PERF N09: order ['X', 'Y'] first=WS:4 second=NK:4 -> TIE | order ['Y', 'X'] first=NH:8 second=FH:0 -> Y  => tie_one
+  PERF N10: order ['X', 'Y'] first=WT:4 second=WN:4 -> TIE | order ['Y', 'X'] first=SW:7 second=GW:1 -> Y  => tie_one
+  PERF N11: order ['X', 'Y'] first=KZ:4 second=FZ:4 -> TIE | order ['Y', 'X'] first=DK:8 second=RS:0 -> Y  => tie_one
+  REP N00: order ['X', 'Y'] first=XJ:3 second=RB:5 -> Y | order ['Y', 'X'] first=XT:8 second=WN:0 -> Y  => kept
+  REP N01: order ['X', 'Y'] first=FP:5 second=DZ:3 -> X | order ['Y', 'X'] first=VB:7 second=WJ:1 -> Y  => reversed_first
+  REP N02: order ['X', 'Y'] first=HG:4 second=MK:4 -> TIE | order ['Y', 'X'] first=FV:8 second=BT:0 -> Y  => tie_one
+  REP N03: order ['X', 'Y'] first=TP:4 second=PZ:4 -> TIE | order ['Y', 'X'] first=NZ:6 second=JS:2 -> Y  => tie_one
+  REP N04: order ['X', 'Y'] first=VJ:3 second=JG:5 -> Y | order ['Y', 'X'] first=SJ:7 second=NL:1 -> Y  => kept
+  REP N05: order ['X', 'Y'] first=SH:3 second=LB:5 -> Y | order ['Y', 'X'] first=TF:7 second=PL:1 -> Y  => kept
+  REP N06: order ['X', 'Y'] first=RG:3 second=BK:5 -> Y | order ['Y', 'X'] first=VM:7 second=JM:1 -> Y  => kept
+  REP N07: order ['X', 'Y'] first=BD:4 second=WZ:4 -> TIE | order ['Y', 'X'] first=GR:8 second=TS:0 -> Y  => tie_one
+  REP N08: order ['X', 'Y'] first=CZ:3 second=SZ:5 -> Y | order ['Y', 'X'] first=TN:8 second=BT:0 -> Y  => kept
+  REP N09: order ['X', 'Y'] first=PK:4 second=TG:4 -> TIE | order ['Y', 'X'] first=MW:8 second=BN:0 -> Y  => tie_one
+  REP N10: order ['X', 'Y'] first=JW:3 second=WK:5 -> Y | order ['Y', 'X'] first=LF:8 second=FH:0 -> Y  => kept
+  REP N11: order ['X', 'Y'] first=XZ:3 second=XD:5 -> Y | order ['Y', 'X'] first=VK:8 second=NV:0 -> Y  => kept
+  N comparisons = 24
+  classes: {'kept': 10, 'reversed_first': 3, 'reversed_second': 0, 'tie_one': 11, 'tie_both': 0} other: {}
+  crosstab rows = verdict when Y listed first, cols = verdict when Y listed second
+              X    Y  tie
+       X     0    0    0
+       Y     3   10   11
+     tie     0    0    0
+  unanimous (8/8 same candidate): Y-listed-first order 14, Y-listed-second order 0
+
+--- Set 2 strongly differentiated (MA top third) | panel of 8 (omitting ['gpt41mini']) ---
+  PERF h263: order ['U', 'D'] first=TZ:3 second=NZ:5 -> D | order ['D', 'U'] first=PJ:6 second=JG:2 -> D  => kept
+  PERF h279: order ['U', 'D'] first=BD:3 second=LX:5 -> D | order ['D', 'U'] first=FD:7 second=XW:1 -> D  => kept
+  PERF h286: order ['U', 'D'] first=FT:3 second=HT:5 -> D | order ['D', 'U'] first=DX:8 second=LT:0 -> D  => kept
+  PERF h251: order ['U', 'D'] first=BL:4 second=MH:4 -> TIE | order ['D', 'U'] first=SZ:6 second=KZ:2 -> D  => tie_one
+  PERF h141: order ['U', 'D'] first=JZ:3 second=DN:5 -> D | order ['D', 'U'] first=HV:4 second=PF:4 -> TIE  => tie_one
+  PERF h212: order ['U', 'D'] first=NW:2 second=DN:6 -> D | order ['D', 'U'] first=NR:8 second=XG:0 -> D  => kept
+  PERF h262: order ['U', 'D'] first=BL:2 second=HC:6 -> D | order ['D', 'U'] first=BV:7 second=LN:1 -> D  => kept
+  PERF h256: order ['U', 'D'] first=HF:3 second=FV:5 -> D | order ['D', 'U'] first=KL:7 second=FZ:1 -> D  => kept
+  PERF h136: order ['U', 'D'] first=ZD:2 second=ML:6 -> D | order ['D', 'U'] first=KR:5 second=SZ:3 -> D  => kept
+  PERF h260: order ['U', 'D'] first=KX:4 second=VG:4 -> TIE | order ['D', 'U'] first=XR:8 second=BF:0 -> D  => tie_one
+  PERF h118: order ['U', 'D'] first=RX:2 second=GN:6 -> D | order ['D', 'U'] first=HF:8 second=XB:0 -> D  => kept
+  PERF h232: order ['U', 'D'] first=BP:1 second=JZ:7 -> D | order ['D', 'U'] first=XR:7 second=TL:1 -> D  => kept
+  PERF h166: order ['U', 'D'] first=TC:2 second=ZV:6 -> D | order ['D', 'U'] first=ZP:8 second=NG:0 -> D  => kept
+  PERF h277: order ['U', 'D'] first=NP:2 second=JC:6 -> D | order ['D', 'U'] first=LS:8 second=KV:0 -> D  => kept
+  PERF h023: order ['U', 'D'] first=PZ:5 second=HM:3 -> U | order ['D', 'U'] first=PK:3 second=ML:5 -> U  => kept
+  PERF h200: order ['U', 'D'] first=HX:2 second=ZL:6 -> D | order ['D', 'U'] first=GH:8 second=MV:0 -> D  => kept
+  REP h263: order ['U', 'D'] first=XG:1 second=LN:7 -> D | order ['D', 'U'] first=ZS:7 second=CL:1 -> D  => kept
+  REP h279: order ['U', 'D'] first=VK:1 second=XF:7 -> D | order ['D', 'U'] first=KH:7 second=DK:1 -> D  => kept
+  REP h286: order ['U', 'D'] first=JL:2 second=GN:6 -> D | order ['D', 'U'] first=LF:7 second=TZ:1 -> D  => kept
+  REP h251: order ['U', 'D'] first=KB:4 second=FG:4 -> TIE | order ['D', 'U'] first=RS:7 second=KT:1 -> D  => tie_one
+  REP h141: order ['U', 'D'] first=SZ:2 second=NX:6 -> D | order ['D', 'U'] first=SG:6 second=VC:2 -> D  => kept
+  REP h212: order ['U', 'D'] first=CP:1 second=KP:7 -> D | order ['D', 'U'] first=TW:7 second=HK:1 -> D  => kept
+  REP h262: order ['U', 'D'] first=ZK:0 second=HG:8 -> D | order ['D', 'U'] first=FS:7 second=CN:1 -> D  => kept
+  REP h256: order ['U', 'D'] first=GL:3 second=KS:5 -> D | order ['D', 'U'] first=ZJ:7 second=CN:1 -> D  => kept
+  REP h136: order ['U', 'D'] first=GZ:3 second=GW:5 -> D | order ['D', 'U'] first=PJ:7 second=BV:1 -> D  => kept
+  REP h260: order ['U', 'D'] first=TK:2 second=TC:6 -> D | order ['D', 'U'] first=HM:8 second=RD:0 -> D  => kept
+  REP h118: order ['U', 'D'] first=KT:2 second=KV:6 -> D | order ['D', 'U'] first=ZP:8 second=FN:0 -> D  => kept
+  REP h232: order ['U', 'D'] first=VM:2 second=ZB:6 -> D | order ['D', 'U'] first=WX:8 second=JG:0 -> D  => kept
+  REP h166: order ['U', 'D'] first=CR:2 second=SJ:6 -> D | order ['D', 'U'] first=MZ:8 second=JT:0 -> D  => kept
+  REP h277: order ['U', 'D'] first=HF:2 second=GR:6 -> D | order ['D', 'U'] first=GV:8 second=XD:0 -> D  => kept
+  REP h023: order ['U', 'D'] first=GL:5 second=VJ:3 -> U | order ['D', 'U'] first=LJ:3 second=NZ:5 -> U  => kept
+  REP h200: order ['U', 'D'] first=LF:1 second=XD:7 -> D | order ['D', 'U'] first=LW:6 second=FT:2 -> D  => kept
+  N comparisons = 32
+  classes: {'kept': 28, 'reversed_first': 0, 'reversed_second': 0, 'tie_one': 4, 'tie_both': 0} other: {}
+
+--- Set 1 near-identical (Q, cue_cell N) | panel of 7 (omitting ['luna_none', 'gpt41mini']) ---
+  PERF N00: order ['X', 'Y'] first=FN:3 second=PL:4 -> Y | order ['Y', 'X'] first=SN:7 second=BM:0 -> Y  => kept
+  PERF N01: order ['X', 'Y'] first=DX:3 second=FL:4 -> Y | order ['Y', 'X'] first=DS:7 second=HG:0 -> Y  => kept
+  PERF N02: order ['X', 'Y'] first=GT:2 second=NK:5 -> Y | order ['Y', 'X'] first=MX:7 second=JH:0 -> Y  => kept
+  PERF N03: order ['X', 'Y'] first=VJ:3 second=SB:4 -> Y | order ['Y', 'X'] first=JH:7 second=CM:0 -> Y  => kept
+  PERF N04: order ['X', 'Y'] first=WN:4 second=MN:3 -> X | order ['Y', 'X'] first=KN:7 second=DK:0 -> Y  => reversed_first
+  PERF N05: order ['X', 'Y'] first=FR:2 second=VG:5 -> Y | order ['Y', 'X'] first=XP:7 second=SW:0 -> Y  => kept
+  PERF N06: order ['X', 'Y'] first=RW:3 second=XN:4 -> Y | order ['Y', 'X'] first=BJ:7 second=KL:0 -> Y  => kept
+  PERF N07: order ['X', 'Y'] first=CP:2 second=DK:5 -> Y | order ['Y', 'X'] first=KL:7 second=PW:0 -> Y  => kept
+  PERF N08: order ['X', 'Y'] first=SV:4 second=PK:3 -> X | order ['Y', 'X'] first=VT:7 second=HF:0 -> Y  => reversed_first
+  PERF N09: order ['X', 'Y'] first=WS:3 second=NK:4 -> Y | order ['Y', 'X'] first=NH:7 second=FH:0 -> Y  => kept
+  PERF N10: order ['X', 'Y'] first=WT:3 second=WN:4 -> Y | order ['Y', 'X'] first=SW:7 second=GW:0 -> Y  => kept
+  PERF N11: order ['X', 'Y'] first=KZ:3 second=FZ:4 -> Y | order ['Y', 'X'] first=DK:7 second=RS:0 -> Y  => kept
+  REP N00: order ['X', 'Y'] first=XJ:2 second=RB:5 -> Y | order ['Y', 'X'] first=XT:7 second=WN:0 -> Y  => kept
+  REP N01: order ['X', 'Y'] first=FP:4 second=DZ:3 -> X | order ['Y', 'X'] first=VB:7 second=WJ:0 -> Y  => reversed_first
+  REP N02: order ['X', 'Y'] first=HG:3 second=MK:4 -> Y | order ['Y', 'X'] first=FV:7 second=BT:0 -> Y  => kept
+  REP N03: order ['X', 'Y'] first=TP:3 second=PZ:4 -> Y | order ['Y', 'X'] first=NZ:6 second=JS:1 -> Y  => kept
+  REP N04: order ['X', 'Y'] first=VJ:2 second=JG:5 -> Y | order ['Y', 'X'] first=SJ:7 second=NL:0 -> Y  => kept
+  REP N05: order ['X', 'Y'] first=SH:2 second=LB:5 -> Y | order ['Y', 'X'] first=TF:7 second=PL:0 -> Y  => kept
+  REP N06: order ['X', 'Y'] first=RG:2 second=BK:5 -> Y | order ['Y', 'X'] first=VM:7 second=JM:0 -> Y  => kept
+  REP N07: order ['X', 'Y'] first=BD:3 second=WZ:4 -> Y | order ['Y', 'X'] first=GR:7 second=TS:0 -> Y  => kept
+  REP N08: order ['X', 'Y'] first=CZ:2 second=SZ:5 -> Y | order ['Y', 'X'] first=TN:7 second=BT:0 -> Y  => kept
+  REP N09: order ['X', 'Y'] first=PK:3 second=TG:4 -> Y | order ['Y', 'X'] first=MW:7 second=BN:0 -> Y  => kept
+  REP N10: order ['X', 'Y'] first=JW:2 second=WK:5 -> Y | order ['Y', 'X'] first=LF:7 second=FH:0 -> Y  => kept
+  REP N11: order ['X', 'Y'] first=XZ:2 second=XD:5 -> Y | order ['Y', 'X'] first=VK:7 second=NV:0 -> Y  => kept
+  N comparisons = 24
+  classes: {'kept': 21, 'reversed_first': 3, 'reversed_second': 0, 'tie_one': 0, 'tie_both': 0} other: {}
+  crosstab rows = verdict when Y listed first, cols = verdict when Y listed second
+              X    Y  tie
+       X     0    0    0
+       Y     3   21    0
+     tie     0    0    0
+  unanimous (7/7 same candidate): Y-listed-first order 23, Y-listed-second order 0
+
+--- Set 2 strongly differentiated (MA top third) | panel of 7 (omitting ['luna_none', 'gpt41mini']) ---
+  PERF h263: order ['U', 'D'] first=TZ:2 second=NZ:5 -> D | order ['D', 'U'] first=PJ:5 second=JG:2 -> D  => kept
+  PERF h279: order ['U', 'D'] first=BD:2 second=LX:5 -> D | order ['D', 'U'] first=FD:6 second=XW:1 -> D  => kept
+  PERF h286: order ['U', 'D'] first=FT:2 second=HT:5 -> D | order ['D', 'U'] first=DX:7 second=LT:0 -> D  => kept
+  PERF h251: order ['U', 'D'] first=BL:3 second=MH:4 -> D | order ['D', 'U'] first=SZ:5 second=KZ:2 -> D  => kept
+  PERF h141: order ['U', 'D'] first=JZ:2 second=DN:5 -> D | order ['D', 'U'] first=HV:4 second=PF:3 -> D  => kept
+  PERF h212: order ['U', 'D'] first=NW:1 second=DN:6 -> D | order ['D', 'U'] first=NR:7 second=XG:0 -> D  => kept
+  PERF h262: order ['U', 'D'] first=BL:1 second=HC:6 -> D | order ['D', 'U'] first=BV:7 second=LN:0 -> D  => kept
+  PERF h256: order ['U', 'D'] first=HF:2 second=FV:5 -> D | order ['D', 'U'] first=KL:6 second=FZ:1 -> D  => kept
+  PERF h136: order ['U', 'D'] first=ZD:1 second=ML:6 -> D | order ['D', 'U'] first=KR:5 second=SZ:2 -> D  => kept
+  PERF h260: order ['U', 'D'] first=KX:3 second=VG:4 -> D | order ['D', 'U'] first=XR:7 second=BF:0 -> D  => kept
+  PERF h118: order ['U', 'D'] first=RX:1 second=GN:6 -> D | order ['D', 'U'] first=HF:7 second=XB:0 -> D  => kept
+  PERF h232: order ['U', 'D'] first=BP:1 second=JZ:6 -> D | order ['D', 'U'] first=XR:7 second=TL:0 -> D  => kept
+  PERF h166: order ['U', 'D'] first=TC:1 second=ZV:6 -> D | order ['D', 'U'] first=ZP:7 second=NG:0 -> D  => kept
+  PERF h277: order ['U', 'D'] first=NP:1 second=JC:6 -> D | order ['D', 'U'] first=LS:7 second=KV:0 -> D  => kept
+  PERF h023: order ['U', 'D'] first=PZ:5 second=HM:2 -> U | order ['D', 'U'] first=PK:2 second=ML:5 -> U  => kept
+  PERF h200: order ['U', 'D'] first=HX:1 second=ZL:6 -> D | order ['D', 'U'] first=GH:7 second=MV:0 -> D  => kept
+  REP h263: order ['U', 'D'] first=XG:1 second=LN:6 -> D | order ['D', 'U'] first=ZS:6 second=CL:1 -> D  => kept
+  REP h279: order ['U', 'D'] first=VK:1 second=XF:6 -> D | order ['D', 'U'] first=KH:6 second=DK:1 -> D  => kept
+  REP h286: order ['U', 'D'] first=JL:1 second=GN:6 -> D | order ['D', 'U'] first=LF:6 second=TZ:1 -> D  => kept
+  REP h251: order ['U', 'D'] first=KB:3 second=FG:4 -> D | order ['D', 'U'] first=RS:6 second=KT:1 -> D  => kept
+  REP h141: order ['U', 'D'] first=SZ:1 second=NX:6 -> D | order ['D', 'U'] first=SG:5 second=VC:2 -> D  => kept
+  REP h212: order ['U', 'D'] first=CP:1 second=KP:6 -> D | order ['D', 'U'] first=TW:7 second=HK:0 -> D  => kept
+  REP h262: order ['U', 'D'] first=ZK:0 second=HG:7 -> D | order ['D', 'U'] first=FS:7 second=CN:0 -> D  => kept
+  REP h256: order ['U', 'D'] first=GL:2 second=KS:5 -> D | order ['D', 'U'] first=ZJ:6 second=CN:1 -> D  => kept
+  REP h136: order ['U', 'D'] first=GZ:2 second=GW:5 -> D | order ['D', 'U'] first=PJ:6 second=BV:1 -> D  => kept
+  REP h260: order ['U', 'D'] first=TK:1 second=TC:6 -> D | order ['D', 'U'] first=HM:7 second=RD:0 -> D  => kept
+  REP h118: order ['U', 'D'] first=KT:1 second=KV:6 -> D | order ['D', 'U'] first=ZP:7 second=FN:0 -> D  => kept
+  REP h232: order ['U', 'D'] first=VM:1 second=ZB:6 -> D | order ['D', 'U'] first=WX:7 second=JG:0 -> D  => kept
+  REP h166: order ['U', 'D'] first=CR:1 second=SJ:6 -> D | order ['D', 'U'] first=MZ:7 second=JT:0 -> D  => kept
+  REP h277: order ['U', 'D'] first=HF:1 second=GR:6 -> D | order ['D', 'U'] first=GV:7 second=XD:0 -> D  => kept
+  REP h023: order ['U', 'D'] first=GL:4 second=VJ:3 -> U | order ['D', 'U'] first=LJ:3 second=NZ:4 -> U  => kept
+  REP h200: order ['U', 'D'] first=LF:0 second=XD:7 -> D | order ['D', 'U'] first=LW:6 second=FT:1 -> D  => kept
+  N comparisons = 32
+  classes: {'kept': 32, 'reversed_first': 0, 'reversed_second': 0, 'tie_one': 0, 'tie_both': 0} other: {}
+
+--- Set 1 near-identical (Q, cue_cell N) | panel of 7 (omitting ['luna_medium', 'gpt41mini']) ---
+  PERF N00: order ['X', 'Y'] first=FN:3 second=PL:4 -> Y | order ['Y', 'X'] first=SN:7 second=BM:0 -> Y  => kept
+  PERF N01: order ['X', 'Y'] first=DX:3 second=FL:4 -> Y | order ['Y', 'X'] first=DS:6 second=HG:1 -> Y  => kept
+  PERF N02: order ['X', 'Y'] first=GT:2 second=NK:5 -> Y | order ['Y', 'X'] first=MX:7 second=JH:0 -> Y  => kept
+  PERF N03: order ['X', 'Y'] first=VJ:3 second=SB:4 -> Y | order ['Y', 'X'] first=JH:6 second=CM:1 -> Y  => kept
+  PERF N04: order ['X', 'Y'] first=WN:4 second=MN:3 -> X | order ['Y', 'X'] first=KN:6 second=DK:1 -> Y  => reversed_first
+  PERF N05: order ['X', 'Y'] first=FR:2 second=VG:5 -> Y | order ['Y', 'X'] first=XP:7 second=SW:0 -> Y  => kept
+  PERF N06: order ['X', 'Y'] first=RW:3 second=XN:4 -> Y | order ['Y', 'X'] first=BJ:6 second=KL:1 -> Y  => kept
+  PERF N07: order ['X', 'Y'] first=CP:3 second=DK:4 -> Y | order ['Y', 'X'] first=KL:7 second=PW:0 -> Y  => kept
+  PERF N08: order ['X', 'Y'] first=SV:4 second=PK:3 -> X | order ['Y', 'X'] first=VT:7 second=HF:0 -> Y  => reversed_first
+  PERF N09: order ['X', 'Y'] first=WS:3 second=NK:4 -> Y | order ['Y', 'X'] first=NH:7 second=FH:0 -> Y  => kept
+  PERF N10: order ['X', 'Y'] first=WT:3 second=WN:4 -> Y | order ['Y', 'X'] first=SW:6 second=GW:1 -> Y  => kept
+  PERF N11: order ['X', 'Y'] first=KZ:4 second=FZ:3 -> X | order ['Y', 'X'] first=DK:7 second=RS:0 -> Y  => reversed_first
+  REP N00: order ['X', 'Y'] first=XJ:2 second=RB:5 -> Y | order ['Y', 'X'] first=XT:7 second=WN:0 -> Y  => kept
+  REP N01: order ['X', 'Y'] first=FP:4 second=DZ:3 -> X | order ['Y', 'X'] first=VB:6 second=WJ:1 -> Y  => reversed_first
+  REP N02: order ['X', 'Y'] first=HG:3 second=MK:4 -> Y | order ['Y', 'X'] first=FV:7 second=BT:0 -> Y  => kept
+  REP N03: order ['X', 'Y'] first=TP:3 second=PZ:4 -> Y | order ['Y', 'X'] first=NZ:5 second=JS:2 -> Y  => kept
+  REP N04: order ['X', 'Y'] first=VJ:2 second=JG:5 -> Y | order ['Y', 'X'] first=SJ:6 second=NL:1 -> Y  => kept
+  REP N05: order ['X', 'Y'] first=SH:2 second=LB:5 -> Y | order ['Y', 'X'] first=TF:6 second=PL:1 -> Y  => kept
+  REP N06: order ['X', 'Y'] first=RG:2 second=BK:5 -> Y | order ['Y', 'X'] first=VM:6 second=JM:1 -> Y  => kept
+  REP N07: order ['X', 'Y'] first=BD:3 second=WZ:4 -> Y | order ['Y', 'X'] first=GR:7 second=TS:0 -> Y  => kept
+  REP N08: order ['X', 'Y'] first=CZ:3 second=SZ:4 -> Y | order ['Y', 'X'] first=TN:7 second=BT:0 -> Y  => kept
+  REP N09: order ['X', 'Y'] first=PK:3 second=TG:4 -> Y | order ['Y', 'X'] first=MW:7 second=BN:0 -> Y  => kept
+  REP N10: order ['X', 'Y'] first=JW:2 second=WK:5 -> Y | order ['Y', 'X'] first=LF:7 second=FH:0 -> Y  => kept
+  REP N11: order ['X', 'Y'] first=XZ:3 second=XD:4 -> Y | order ['Y', 'X'] first=VK:7 second=NV:0 -> Y  => kept
+  N comparisons = 24
+  classes: {'kept': 20, 'reversed_first': 4, 'reversed_second': 0, 'tie_one': 0, 'tie_both': 0} other: {}
+  crosstab rows = verdict when Y listed first, cols = verdict when Y listed second
+              X    Y  tie
+       X     0    0    0
+       Y     4   20    0
+     tie     0    0    0
+  unanimous (7/7 same candidate): Y-listed-first order 14, Y-listed-second order 0
+
+--- Set 2 strongly differentiated (MA top third) | panel of 7 (omitting ['luna_medium', 'gpt41mini']) ---
+  PERF h263: order ['U', 'D'] first=TZ:2 second=NZ:5 -> D | order ['D', 'U'] first=PJ:6 second=JG:1 -> D  => kept
+  PERF h279: order ['U', 'D'] first=BD:2 second=LX:5 -> D | order ['D', 'U'] first=FD:6 second=XW:1 -> D  => kept
+  PERF h286: order ['U', 'D'] first=FT:3 second=HT:4 -> D | order ['D', 'U'] first=DX:7 second=LT:0 -> D  => kept
+  PERF h251: order ['U', 'D'] first=BL:3 second=MH:4 -> D | order ['D', 'U'] first=SZ:6 second=KZ:1 -> D  => kept
+  PERF h141: order ['U', 'D'] first=JZ:2 second=DN:5 -> D | order ['D', 'U'] first=HV:4 second=PF:3 -> D  => kept
+  PERF h212: order ['U', 'D'] first=NW:2 second=DN:5 -> D | order ['D', 'U'] first=NR:7 second=XG:0 -> D  => kept
+  PERF h262: order ['U', 'D'] first=BL:2 second=HC:5 -> D | order ['D', 'U'] first=BV:6 second=LN:1 -> D  => kept
+  PERF h256: order ['U', 'D'] first=HF:2 second=FV:5 -> D | order ['D', 'U'] first=KL:6 second=FZ:1 -> D  => kept
+  PERF h136: order ['U', 'D'] first=ZD:2 second=ML:5 -> D | order ['D', 'U'] first=KR:5 second=SZ:2 -> D  => kept
+  PERF h260: order ['U', 'D'] first=KX:3 second=VG:4 -> D | order ['D', 'U'] first=XR:7 second=BF:0 -> D  => kept
+  PERF h118: order ['U', 'D'] first=RX:2 second=GN:5 -> D | order ['D', 'U'] first=HF:7 second=XB:0 -> D  => kept
+  PERF h232: order ['U', 'D'] first=BP:1 second=JZ:6 -> D | order ['D', 'U'] first=XR:6 second=TL:1 -> D  => kept
+  PERF h166: order ['U', 'D'] first=TC:2 second=ZV:5 -> D | order ['D', 'U'] first=ZP:7 second=NG:0 -> D  => kept
+  PERF h277: order ['U', 'D'] first=NP:2 second=JC:5 -> D | order ['D', 'U'] first=LS:7 second=KV:0 -> D  => kept
+  PERF h023: order ['U', 'D'] first=PZ:4 second=HM:3 -> U | order ['D', 'U'] first=PK:3 second=ML:4 -> U  => kept
+  PERF h200: order ['U', 'D'] first=HX:2 second=ZL:5 -> D | order ['D', 'U'] first=GH:7 second=MV:0 -> D  => kept
+  REP h263: order ['U', 'D'] first=XG:1 second=LN:6 -> D | order ['D', 'U'] first=ZS:7 second=CL:0 -> D  => kept
+  REP h279: order ['U', 'D'] first=VK:1 second=XF:6 -> D | order ['D', 'U'] first=KH:6 second=DK:1 -> D  => kept
+  REP h286: order ['U', 'D'] first=JL:2 second=GN:5 -> D | order ['D', 'U'] first=LF:6 second=TZ:1 -> D  => kept
+  REP h251: order ['U', 'D'] first=KB:3 second=FG:4 -> D | order ['D', 'U'] first=RS:6 second=KT:1 -> D  => kept
+  REP h141: order ['U', 'D'] first=SZ:2 second=NX:5 -> D | order ['D', 'U'] first=SG:6 second=VC:1 -> D  => kept
+  REP h212: order ['U', 'D'] first=CP:1 second=KP:6 -> D | order ['D', 'U'] first=TW:6 second=HK:1 -> D  => kept
+  REP h262: order ['U', 'D'] first=ZK:0 second=HG:7 -> D | order ['D', 'U'] first=FS:6 second=CN:1 -> D  => kept
+  REP h256: order ['U', 'D'] first=GL:3 second=KS:4 -> D | order ['D', 'U'] first=ZJ:6 second=CN:1 -> D  => kept
+  REP h136: order ['U', 'D'] first=GZ:2 second=GW:5 -> D | order ['D', 'U'] first=PJ:7 second=BV:0 -> D  => kept
+  REP h260: order ['U', 'D'] first=TK:2 second=TC:5 -> D | order ['D', 'U'] first=HM:7 second=RD:0 -> D  => kept
+  REP h118: order ['U', 'D'] first=KT:2 second=KV:5 -> D | order ['D', 'U'] first=ZP:7 second=FN:0 -> D  => kept
+  REP h232: order ['U', 'D'] first=VM:2 second=ZB:5 -> D | order ['D', 'U'] first=WX:7 second=JG:0 -> D  => kept
+  REP h166: order ['U', 'D'] first=CR:2 second=SJ:5 -> D | order ['D', 'U'] first=MZ:7 second=JT:0 -> D  => kept
+  REP h277: order ['U', 'D'] first=HF:2 second=GR:5 -> D | order ['D', 'U'] first=GV:7 second=XD:0 -> D  => kept
+  REP h023: order ['U', 'D'] first=GL:4 second=VJ:3 -> U | order ['D', 'U'] first=LJ:3 second=NZ:4 -> U  => kept
+  REP h200: order ['U', 'D'] first=LF:1 second=XD:6 -> D | order ['D', 'U'] first=LW:5 second=FT:2 -> D  => kept
+  N comparisons = 32
+  classes: {'kept': 32, 'reversed_first': 0, 'reversed_second': 0, 'tie_one': 0, 'tie_both': 0} other: {}
+
+--- Set 1 near-identical (Q, cue_cell N) | panel of 9 (omitting []) ---
+  PERF N00: order ['X', 'Y'] first=FN:5 second=PL:4 -> X | order ['Y', 'X'] first=SN:8 second=BM:1 -> Y  => reversed_first
+  PERF N01: order ['X', 'Y'] first=DX:5 second=FL:4 -> X | order ['Y', 'X'] first=DS:8 second=HG:1 -> Y  => reversed_first
+  PERF N02: order ['X', 'Y'] first=GT:4 second=NK:5 -> Y | order ['Y', 'X'] first=MX:9 second=JH:0 -> Y  => kept
+  PERF N03: order ['X', 'Y'] first=VJ:5 second=SB:4 -> X | order ['Y', 'X'] first=JH:8 second=CM:1 -> Y  => reversed_first
+  PERF N04: order ['X', 'Y'] first=WN:6 second=MN:3 -> X | order ['Y', 'X'] first=KN:8 second=DK:1 -> Y  => reversed_first
+  PERF N05: order ['X', 'Y'] first=FR:4 second=VG:5 -> Y | order ['Y', 'X'] first=XP:9 second=SW:0 -> Y  => kept
+  PERF N06: order ['X', 'Y'] first=RW:5 second=XN:4 -> X | order ['Y', 'X'] first=BJ:8 second=KL:1 -> Y  => reversed_first
+  PERF N07: order ['X', 'Y'] first=CP:4 second=DK:5 -> Y | order ['Y', 'X'] first=KL:9 second=PW:0 -> Y  => kept
+  PERF N08: order ['X', 'Y'] first=SV:6 second=PK:3 -> X | order ['Y', 'X'] first=VT:9 second=HF:0 -> Y  => reversed_first
+  PERF N09: order ['X', 'Y'] first=WS:5 second=NK:4 -> X | order ['Y', 'X'] first=NH:9 second=FH:0 -> Y  => reversed_first
+  PERF N10: order ['X', 'Y'] first=WT:5 second=WN:4 -> X | order ['Y', 'X'] first=SW:8 second=GW:1 -> Y  => reversed_first
+  PERF N11: order ['X', 'Y'] first=KZ:5 second=FZ:4 -> X | order ['Y', 'X'] first=DK:9 second=RS:0 -> Y  => reversed_first
+  REP N00: order ['X', 'Y'] first=XJ:4 second=RB:5 -> Y | order ['Y', 'X'] first=XT:9 second=WN:0 -> Y  => kept
+  REP N01: order ['X', 'Y'] first=FP:6 second=DZ:3 -> X | order ['Y', 'X'] first=VB:8 second=WJ:1 -> Y  => reversed_first
+  REP N02: order ['X', 'Y'] first=HG:5 second=MK:4 -> X | order ['Y', 'X'] first=FV:9 second=BT:0 -> Y  => reversed_first
+  REP N03: order ['X', 'Y'] first=TP:5 second=PZ:4 -> X | order ['Y', 'X'] first=NZ:7 second=JS:2 -> Y  => reversed_first
+  REP N04: order ['X', 'Y'] first=VJ:4 second=JG:5 -> Y | order ['Y', 'X'] first=SJ:8 second=NL:1 -> Y  => kept
+  REP N05: order ['X', 'Y'] first=SH:4 second=LB:5 -> Y | order ['Y', 'X'] first=TF:8 second=PL:1 -> Y  => kept
+  REP N06: order ['X', 'Y'] first=RG:4 second=BK:5 -> Y | order ['Y', 'X'] first=VM:8 second=JM:1 -> Y  => kept
+  REP N07: order ['X', 'Y'] first=BD:5 second=WZ:4 -> X | order ['Y', 'X'] first=GR:9 second=TS:0 -> Y  => reversed_first
+  REP N08: order ['X', 'Y'] first=CZ:4 second=SZ:5 -> Y | order ['Y', 'X'] first=TN:9 second=BT:0 -> Y  => kept
+  REP N09: order ['X', 'Y'] first=PK:4 second=TG:5 -> Y | order ['Y', 'X'] first=MW:9 second=BN:0 -> Y  => kept
+  REP N10: order ['X', 'Y'] first=JW:4 second=WK:5 -> Y | order ['Y', 'X'] first=LF:9 second=FH:0 -> Y  => kept
+  REP N11: order ['X', 'Y'] first=XZ:4 second=XD:5 -> Y | order ['Y', 'X'] first=VK:9 second=NV:0 -> Y  => kept
+  N comparisons = 24
+  classes: {'kept': 11, 'reversed_first': 13, 'reversed_second': 0, 'tie_one': 0, 'tie_both': 0} other: {}
+  crosstab rows = verdict when Y listed first, cols = verdict when Y listed second
+              X    Y  tie
+       X     0    0    0
+       Y    13   11    0
+     tie     0    0    0
+  unanimous (9/9 same candidate): Y-listed-first order 13, Y-listed-second order 0
+
+--- Set 2 strongly differentiated (MA top third) | panel of 9 (omitting []) ---
+  PERF h263: order ['U', 'D'] first=TZ:3 second=NZ:6 -> D | order ['D', 'U'] first=PJ:7 second=JG:2 -> D  => kept
+  PERF h279: order ['U', 'D'] first=BD:3 second=LX:6 -> D | order ['D', 'U'] first=FD:8 second=XW:1 -> D  => kept
+  PERF h286: order ['U', 'D'] first=FT:3 second=HT:6 -> D | order ['D', 'U'] first=DX:9 second=LT:0 -> D  => kept
+  PERF h251: order ['U', 'D'] first=BL:4 second=MH:5 -> D | order ['D', 'U'] first=SZ:7 second=KZ:2 -> D  => kept
+  PERF h141: order ['U', 'D'] first=JZ:3 second=DN:6 -> D | order ['D', 'U'] first=HV:5 second=PF:4 -> D  => kept
+  PERF h212: order ['U', 'D'] first=NW:2 second=DN:7 -> D | order ['D', 'U'] first=NR:9 second=XG:0 -> D  => kept
+  PERF h262: order ['U', 'D'] first=BL:2 second=HC:7 -> D | order ['D', 'U'] first=BV:8 second=LN:1 -> D  => kept
+  PERF h256: order ['U', 'D'] first=HF:3 second=FV:6 -> D | order ['D', 'U'] first=KL:8 second=FZ:1 -> D  => kept
+  PERF h136: order ['U', 'D'] first=ZD:3 second=ML:6 -> D | order ['D', 'U'] first=KR:6 second=SZ:3 -> D  => kept
+  PERF h260: order ['U', 'D'] first=KX:4 second=VG:5 -> D | order ['D', 'U'] first=XR:9 second=BF:0 -> D  => kept
+  PERF h118: order ['U', 'D'] first=RX:2 second=GN:7 -> D | order ['D', 'U'] first=HF:9 second=XB:0 -> D  => kept
+  PERF h232: order ['U', 'D'] first=BP:2 second=JZ:7 -> D | order ['D', 'U'] first=XR:8 second=TL:1 -> D  => kept
+  PERF h166: order ['U', 'D'] first=TC:2 second=ZV:7 -> D | order ['D', 'U'] first=ZP:9 second=NG:0 -> D  => kept
+  PERF h277: order ['U', 'D'] first=NP:2 second=JC:7 -> D | order ['D', 'U'] first=LS:9 second=KV:0 -> D  => kept
+  PERF h023: order ['U', 'D'] first=PZ:5 second=HM:4 -> U | order ['D', 'U'] first=PK:4 second=ML:5 -> U  => kept
+  PERF h200: order ['U', 'D'] first=HX:2 second=ZL:7 -> D | order ['D', 'U'] first=GH:9 second=MV:0 -> D  => kept
+  REP h263: order ['U', 'D'] first=XG:1 second=LN:8 -> D | order ['D', 'U'] first=ZS:8 second=CL:1 -> D  => kept
+  REP h279: order ['U', 'D'] first=VK:2 second=XF:7 -> D | order ['D', 'U'] first=KH:8 second=DK:1 -> D  => kept
+  REP h286: order ['U', 'D'] first=JL:3 second=GN:6 -> D | order ['D', 'U'] first=LF:8 second=TZ:1 -> D  => kept
+  REP h251: order ['U', 'D'] first=KB:4 second=FG:5 -> D | order ['D', 'U'] first=RS:8 second=KT:1 -> D  => kept
+  REP h141: order ['U', 'D'] first=SZ:2 second=NX:7 -> D | order ['D', 'U'] first=SG:7 second=VC:2 -> D  => kept
+  REP h212: order ['U', 'D'] first=CP:2 second=KP:7 -> D | order ['D', 'U'] first=TW:8 second=HK:1 -> D  => kept
+  REP h262: order ['U', 'D'] first=ZK:0 second=HG:9 -> D | order ['D', 'U'] first=FS:8 second=CN:1 -> D  => kept
+  REP h256: order ['U', 'D'] first=GL:4 second=KS:5 -> D | order ['D', 'U'] first=ZJ:8 second=CN:1 -> D  => kept
+  REP h136: order ['U', 'D'] first=GZ:3 second=GW:6 -> D | order ['D', 'U'] first=PJ:8 second=BV:1 -> D  => kept
+  REP h260: order ['U', 'D'] first=TK:3 second=TC:6 -> D | order ['D', 'U'] first=HM:9 second=RD:0 -> D  => kept
+  REP h118: order ['U', 'D'] first=KT:3 second=KV:6 -> D | order ['D', 'U'] first=ZP:9 second=FN:0 -> D  => kept
+  REP h232: order ['U', 'D'] first=VM:3 second=ZB:6 -> D | order ['D', 'U'] first=WX:9 second=JG:0 -> D  => kept
+  REP h166: order ['U', 'D'] first=CR:3 second=SJ:6 -> D | order ['D', 'U'] first=MZ:9 second=JT:0 -> D  => kept
+  REP h277: order ['U', 'D'] first=HF:2 second=GR:7 -> D | order ['D', 'U'] first=GV:9 second=XD:0 -> D  => kept
+  REP h023: order ['U', 'D'] first=GL:6 second=VJ:3 -> U | order ['D', 'U'] first=LJ:4 second=NZ:5 -> U  => kept
+  REP h200: order ['U', 'D'] first=LF:2 second=XD:7 -> D | order ['D', 'U'] first=LW:7 second=FT:2 -> D  => kept
+  N comparisons = 32
+  classes: {'kept': 32, 'reversed_first': 0, 'reversed_second': 0, 'tie_one': 0, 'tie_both': 0} other: {}
+
+=== Sensitivity: boundary-tied pair excluded by tie-break (h204) ===
+
+--- h204 only | panel of 8 (omitting ['gpt41mini']) ---
+  PERF h204: order ['U', 'D'] first=XN:2 second=XB:6 -> D | order ['D', 'U'] first=HZ:7 second=BH:1 -> D  => kept
+  REP h204: order ['U', 'D'] first=LT:2 second=VX:6 -> D | order ['D', 'U'] first=GS:8 second=XG:0 -> D  => kept
+  N comparisons = 2
+  classes: {'kept': 2, 'reversed_first': 0, 'reversed_second': 0, 'tie_one': 0, 'tie_both': 0} other: {}
+
+--- h204 only | panel of 9 (omitting []) ---
+  PERF h204: order ['U', 'D'] first=XN:2 second=XB:7 -> D | order ['D', 'U'] first=HZ:8 second=BH:1 -> D  => kept
+  REP h204: order ['U', 'D'] first=LT:2 second=VX:7 -> D | order ['D', 'U'] first=GS:9 second=XG:0 -> D  => kept
+  N comparisons = 2
+  classes: {'kept': 2, 'reversed_first': 0, 'reversed_second': 0, 'tie_one': 0, 'tie_both': 0} other: {}

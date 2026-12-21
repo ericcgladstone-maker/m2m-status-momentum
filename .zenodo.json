@@ -1,6 +1,6 @@
 {
   "upload_type": "dataset",
-  "title": "Data and code for: Historical evidence and presentation order in the allocation of authority by language models",
+  "title": "Data and code for: Language models differ in how listing order affects choices between nearly identical track records",
   "creators": [
     {
       "name": "Gladstone, Eric",
@@ -9,7 +9,7 @@
   ],
   "description": "Requests, raw model responses, analysis code, and outputs for a study of how language models allocate decision authority using records of past performance or reputation. The deposit includes two exploratory experiments with gpt-4.1-mini and a replication with eight model configurations. In the replication, candidates' records contained the same values and ended at the same value. The records either matched exactly or differed in the arrangement of earlier values. The deposit includes the prospective replication commitments and additional analyses conducted after the results were observed.",
   "license": "cc-zero",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "keywords": [
     "large language models",
     "multi-agent systems",

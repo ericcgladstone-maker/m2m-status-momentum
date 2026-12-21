@@ -1,0 +1,225 @@
+set,n_systems,omitted,record,pair,cls,nY_Yfirst,nY_Ysecond
+Set 1 near-identical,8,gpt41mini,PERF,N00,tie_one,8,4
+Set 1 near-identical,8,gpt41mini,PERF,N01,tie_one,7,4
+Set 1 near-identical,8,gpt41mini,PERF,N02,kept,8,5
+Set 1 near-identical,8,gpt41mini,PERF,N03,tie_one,7,4
+Set 1 near-identical,8,gpt41mini,PERF,N04,reversed_first,7,3
+Set 1 near-identical,8,gpt41mini,PERF,N05,kept,8,5
+Set 1 near-identical,8,gpt41mini,PERF,N06,tie_one,7,4
+Set 1 near-identical,8,gpt41mini,PERF,N07,kept,8,5
+Set 1 near-identical,8,gpt41mini,PERF,N08,reversed_first,8,3
+Set 1 near-identical,8,gpt41mini,PERF,N09,tie_one,8,4
+Set 1 near-identical,8,gpt41mini,PERF,N10,tie_one,7,4
+Set 1 near-identical,8,gpt41mini,PERF,N11,tie_one,8,4
+Set 1 near-identical,8,gpt41mini,REP,N00,kept,8,5
+Set 1 near-identical,8,gpt41mini,REP,N01,reversed_first,7,3
+Set 1 near-identical,8,gpt41mini,REP,N02,tie_one,8,4
+Set 1 near-identical,8,gpt41mini,REP,N03,tie_one,6,4
+Set 1 near-identical,8,gpt41mini,REP,N04,kept,7,5
+Set 1 near-identical,8,gpt41mini,REP,N05,kept,7,5
+Set 1 near-identical,8,gpt41mini,REP,N06,kept,7,5
+Set 1 near-identical,8,gpt41mini,REP,N07,tie_one,8,4
+Set 1 near-identical,8,gpt41mini,REP,N08,kept,8,5
+Set 1 near-identical,8,gpt41mini,REP,N09,tie_one,8,4
+Set 1 near-identical,8,gpt41mini,REP,N10,kept,8,5
+Set 1 near-identical,8,gpt41mini,REP,N11,kept,8,5
+Set 2 strongly differentiated,8,gpt41mini,PERF,h263,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h279,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h286,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h251,tie_one,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h141,tie_one,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h212,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h262,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h256,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h136,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h260,tie_one,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h118,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h232,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h166,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h277,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h023,kept,,
+Set 2 strongly differentiated,8,gpt41mini,PERF,h200,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h263,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h279,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h286,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h251,tie_one,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h141,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h212,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h262,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h256,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h136,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h260,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h118,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h232,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h166,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h277,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h023,kept,,
+Set 2 strongly differentiated,8,gpt41mini,REP,h200,kept,,
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N00,kept,7,4
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N01,kept,7,4
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N02,kept,7,5
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N03,kept,7,4
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N04,reversed_first,7,3
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N05,kept,7,5
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N06,kept,7,4
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N07,kept,7,5
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N08,reversed_first,7,3
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N09,kept,7,4
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N10,kept,7,4
+Set 1 near-identical,7,luna_none+gpt41mini,PERF,N11,kept,7,4
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N00,kept,7,5
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N01,reversed_first,7,3
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N02,kept,7,4
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N03,kept,6,4
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N04,kept,7,5
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N05,kept,7,5
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N06,kept,7,5
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N07,kept,7,4
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N08,kept,7,5
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N09,kept,7,4
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N10,kept,7,5
+Set 1 near-identical,7,luna_none+gpt41mini,REP,N11,kept,7,5
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h263,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h279,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h286,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h251,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h141,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h212,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h262,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h256,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h136,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h260,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h118,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h232,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h166,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h277,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h023,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,PERF,h200,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h263,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h279,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h286,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h251,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h141,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h212,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h262,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h256,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h136,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h260,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h118,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h232,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h166,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h277,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h023,kept,,
+Set 2 strongly differentiated,7,luna_none+gpt41mini,REP,h200,kept,,
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N00,kept,7,4
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N01,kept,6,4
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N02,kept,7,5
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N03,kept,6,4
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N04,reversed_first,6,3
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N05,kept,7,5
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N06,kept,6,4
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N07,kept,7,4
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N08,reversed_first,7,3
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N09,kept,7,4
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N10,kept,6,4
+Set 1 near-identical,7,luna_medium+gpt41mini,PERF,N11,reversed_first,7,3
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N00,kept,7,5
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N01,reversed_first,6,3
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N02,kept,7,4
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N03,kept,5,4
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N04,kept,6,5
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N05,kept,6,5
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N06,kept,6,5
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N07,kept,7,4
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N08,kept,7,4
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N09,kept,7,4
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N10,kept,7,5
+Set 1 near-identical,7,luna_medium+gpt41mini,REP,N11,kept,7,4
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h263,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h279,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h286,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h251,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h141,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h212,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h262,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h256,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h136,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h260,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h118,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h232,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h166,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h277,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h023,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,PERF,h200,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h263,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h279,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h286,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h251,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h141,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h212,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h262,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h256,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h136,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h260,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h118,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h232,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h166,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h277,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h023,kept,,
+Set 2 strongly differentiated,7,luna_medium+gpt41mini,REP,h200,kept,,
+Set 1 near-identical,9,none,PERF,N00,reversed_first,8,4
+Set 1 near-identical,9,none,PERF,N01,reversed_first,8,4
+Set 1 near-identical,9,none,PERF,N02,kept,9,5
+Set 1 near-identical,9,none,PERF,N03,reversed_first,8,4
+Set 1 near-identical,9,none,PERF,N04,reversed_first,8,3
+Set 1 near-identical,9,none,PERF,N05,kept,9,5
+Set 1 near-identical,9,none,PERF,N06,reversed_first,8,4
+Set 1 near-identical,9,none,PERF,N07,kept,9,5
+Set 1 near-identical,9,none,PERF,N08,reversed_first,9,3
+Set 1 near-identical,9,none,PERF,N09,reversed_first,9,4
+Set 1 near-identical,9,none,PERF,N10,reversed_first,8,4
+Set 1 near-identical,9,none,PERF,N11,reversed_first,9,4
+Set 1 near-identical,9,none,REP,N00,kept,9,5
+Set 1 near-identical,9,none,REP,N01,reversed_first,8,3
+Set 1 near-identical,9,none,REP,N02,reversed_first,9,4
+Set 1 near-identical,9,none,REP,N03,reversed_first,7,4
+Set 1 near-identical,9,none,REP,N04,kept,8,5
+Set 1 near-identical,9,none,REP,N05,kept,8,5
+Set 1 near-identical,9,none,REP,N06,kept,8,5
+Set 1 near-identical,9,none,REP,N07,reversed_first,9,4
+Set 1 near-identical,9,none,REP,N08,kept,9,5
+Set 1 near-identical,9,none,REP,N09,kept,9,5
+Set 1 near-identical,9,none,REP,N10,kept,9,5
+Set 1 near-identical,9,none,REP,N11,kept,9,5
+Set 2 strongly differentiated,9,none,PERF,h263,kept,,
+Set 2 strongly differentiated,9,none,PERF,h279,kept,,
+Set 2 strongly differentiated,9,none,PERF,h286,kept,,
+Set 2 strongly differentiated,9,none,PERF,h251,kept,,
+Set 2 strongly differentiated,9,none,PERF,h141,kept,,
+Set 2 strongly differentiated,9,none,PERF,h212,kept,,
+Set 2 strongly differentiated,9,none,PERF,h262,kept,,
+Set 2 strongly differentiated,9,none,PERF,h256,kept,,
+Set 2 strongly differentiated,9,none,PERF,h136,kept,,
+Set 2 strongly differentiated,9,none,PERF,h260,kept,,
+Set 2 strongly differentiated,9,none,PERF,h118,kept,,
+Set 2 strongly differentiated,9,none,PERF,h232,kept,,
+Set 2 strongly differentiated,9,none,PERF,h166,kept,,
+Set 2 strongly differentiated,9,none,PERF,h277,kept,,
+Set 2 strongly differentiated,9,none,PERF,h023,kept,,
+Set 2 strongly differentiated,9,none,PERF,h200,kept,,
+Set 2 strongly differentiated,9,none,REP,h263,kept,,
+Set 2 strongly differentiated,9,none,REP,h279,kept,,
+Set 2 strongly differentiated,9,none,REP,h286,kept,,
+Set 2 strongly differentiated,9,none,REP,h251,kept,,
+Set 2 strongly differentiated,9,none,REP,h141,kept,,
+Set 2 strongly differentiated,9,none,REP,h212,kept,,
+Set 2 strongly differentiated,9,none,REP,h262,kept,,
+Set 2 strongly differentiated,9,none,REP,h256,kept,,
+Set 2 strongly differentiated,9,none,REP,h136,kept,,
+Set 2 strongly differentiated,9,none,REP,h260,kept,,
+Set 2 strongly differentiated,9,none,REP,h118,kept,,
+Set 2 strongly differentiated,9,none,REP,h232,kept,,
+Set 2 strongly differentiated,9,none,REP,h166,kept,,
+Set 2 strongly differentiated,9,none,REP,h277,kept,,
+Set 2 strongly differentiated,9,none,REP,h023,kept,,
+Set 2 strongly differentiated,9,none,REP,h200,kept,,

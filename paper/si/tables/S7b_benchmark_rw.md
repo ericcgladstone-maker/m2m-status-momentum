@@ -1,4 +1,4 @@
-| System | Record | λ | γ | E Pred. | E Obs. | N PE Pred. | N PE Obs. | Strong PE Pred. | Strong PE Obs. |
+| System | Record | λ | γ | Identical Pred. | Identical Obs. | Near-identical PE Pred. | Near-identical PE Obs. | Strong PE Pred. | Strong PE Obs. |
 |---|---|---|---|---|---|---|---|---|---|
 | gpt-4.1-mini | PERF | .71 | .62 | .73 | 1.00 | .45 | .92 | .07 | .13 |
 | gpt-4.1-mini | REP | 1.00 | 1.09 | .85 | 1.00 | .69 | .92 | .44 | .56 |

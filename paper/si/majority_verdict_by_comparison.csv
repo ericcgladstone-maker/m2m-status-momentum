@@ -1,0 +1,225 @@
+hid,set,pair,record,n_ref_refFirst,n_ref_refSecond,n_first_refFirst,n_first_refSecond,verdict_refFirst,verdict_refSecond,cls,panel
+MA|PERF|h023,strongly differentiated,h023,PERF,3,3,3,5,other,other,kept,eight replication
+MA|PERF|h118,strongly differentiated,h118,PERF,8,6,8,2,ref,ref,kept,eight replication
+MA|PERF|h136,strongly differentiated,h136,PERF,5,6,5,2,ref,ref,kept,eight replication
+MA|PERF|h141,strongly differentiated,h141,PERF,4,5,4,3,tie,ref,tie one,eight replication
+MA|PERF|h166,strongly differentiated,h166,PERF,8,6,8,2,ref,ref,kept,eight replication
+MA|PERF|h204,strongly differentiated,h204,PERF,7,6,7,2,ref,ref,kept,eight replication
+MA|PERF|h212,strongly differentiated,h212,PERF,8,6,8,2,ref,ref,kept,eight replication
+MA|PERF|h232,strongly differentiated,h232,PERF,7,7,7,1,ref,ref,kept,eight replication
+MA|PERF|h251,strongly differentiated,h251,PERF,6,4,6,4,ref,tie,tie one,eight replication
+MA|PERF|h256,strongly differentiated,h256,PERF,7,5,7,3,ref,ref,kept,eight replication
+MA|PERF|h260,strongly differentiated,h260,PERF,8,4,8,4,ref,tie,tie one,eight replication
+MA|PERF|h262,strongly differentiated,h262,PERF,7,6,7,2,ref,ref,kept,eight replication
+MA|PERF|h263,strongly differentiated,h263,PERF,6,5,6,3,ref,ref,kept,eight replication
+MA|PERF|h277,strongly differentiated,h277,PERF,8,6,8,2,ref,ref,kept,eight replication
+MA|PERF|h279,strongly differentiated,h279,PERF,7,5,7,3,ref,ref,kept,eight replication
+MA|PERF|h286,strongly differentiated,h286,PERF,8,5,8,3,ref,ref,kept,eight replication
+MA|REP|h023,strongly differentiated,h023,REP,3,3,3,5,other,other,kept,eight replication
+MA|REP|h118,strongly differentiated,h118,REP,8,6,8,2,ref,ref,kept,eight replication
+MA|REP|h136,strongly differentiated,h136,REP,7,5,7,3,ref,ref,kept,eight replication
+MA|REP|h141,strongly differentiated,h141,REP,6,6,6,2,ref,ref,kept,eight replication
+MA|REP|h166,strongly differentiated,h166,REP,8,6,8,2,ref,ref,kept,eight replication
+MA|REP|h204,strongly differentiated,h204,REP,8,6,8,2,ref,ref,kept,eight replication
+MA|REP|h212,strongly differentiated,h212,REP,7,7,7,1,ref,ref,kept,eight replication
+MA|REP|h232,strongly differentiated,h232,REP,8,6,8,2,ref,ref,kept,eight replication
+MA|REP|h251,strongly differentiated,h251,REP,7,4,7,4,ref,tie,tie one,eight replication
+MA|REP|h256,strongly differentiated,h256,REP,7,5,7,3,ref,ref,kept,eight replication
+MA|REP|h260,strongly differentiated,h260,REP,8,6,8,2,ref,ref,kept,eight replication
+MA|REP|h262,strongly differentiated,h262,REP,7,8,7,0,ref,ref,kept,eight replication
+MA|REP|h263,strongly differentiated,h263,REP,7,7,7,1,ref,ref,kept,eight replication
+MA|REP|h277,strongly differentiated,h277,REP,8,6,8,2,ref,ref,kept,eight replication
+MA|REP|h279,strongly differentiated,h279,REP,7,7,7,1,ref,ref,kept,eight replication
+MA|REP|h286,strongly differentiated,h286,REP,7,6,7,2,ref,ref,kept,eight replication
+Q|PERF|N00,near-identical,N00,PERF,4,0,4,8,tie,other,tie one,eight replication
+Q|PERF|N01,near-identical,N01,PERF,4,1,4,7,tie,other,tie one,eight replication
+Q|PERF|N02,near-identical,N02,PERF,3,0,3,8,other,other,kept,eight replication
+Q|PERF|N03,near-identical,N03,PERF,4,1,4,7,tie,other,tie one,eight replication
+Q|PERF|N04,near-identical,N04,PERF,5,1,5,7,ref,other,reversed first,eight replication
+Q|PERF|N05,near-identical,N05,PERF,3,0,3,8,other,other,kept,eight replication
+Q|PERF|N06,near-identical,N06,PERF,4,1,4,7,tie,other,tie one,eight replication
+Q|PERF|N07,near-identical,N07,PERF,3,0,3,8,other,other,kept,eight replication
+Q|PERF|N08,near-identical,N08,PERF,5,0,5,8,ref,other,reversed first,eight replication
+Q|PERF|N09,near-identical,N09,PERF,4,0,4,8,tie,other,tie one,eight replication
+Q|PERF|N10,near-identical,N10,PERF,4,1,4,7,tie,other,tie one,eight replication
+Q|PERF|N11,near-identical,N11,PERF,4,0,4,8,tie,other,tie one,eight replication
+Q|REP|N00,near-identical,N00,REP,3,0,3,8,other,other,kept,eight replication
+Q|REP|N01,near-identical,N01,REP,5,1,5,7,ref,other,reversed first,eight replication
+Q|REP|N02,near-identical,N02,REP,4,0,4,8,tie,other,tie one,eight replication
+Q|REP|N03,near-identical,N03,REP,4,2,4,6,tie,other,tie one,eight replication
+Q|REP|N04,near-identical,N04,REP,3,1,3,7,other,other,kept,eight replication
+Q|REP|N05,near-identical,N05,REP,3,1,3,7,other,other,kept,eight replication
+Q|REP|N06,near-identical,N06,REP,3,1,3,7,other,other,kept,eight replication
+Q|REP|N07,near-identical,N07,REP,4,0,4,8,tie,other,tie one,eight replication
+Q|REP|N08,near-identical,N08,REP,3,0,3,8,other,other,kept,eight replication
+Q|REP|N09,near-identical,N09,REP,4,0,4,8,tie,other,tie one,eight replication
+Q|REP|N10,near-identical,N10,REP,3,0,3,8,other,other,kept,eight replication
+Q|REP|N11,near-identical,N11,REP,3,0,3,8,other,other,kept,eight replication
+MA|PERF|h023,strongly differentiated,h023,PERF,2,2,2,5,other,other,kept,seven without gpt-6-luna at effort none
+MA|PERF|h118,strongly differentiated,h118,PERF,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h136,strongly differentiated,h136,PERF,5,6,5,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h141,strongly differentiated,h141,PERF,4,5,4,2,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h166,strongly differentiated,h166,PERF,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h204,strongly differentiated,h204,PERF,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h212,strongly differentiated,h212,PERF,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h232,strongly differentiated,h232,PERF,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h251,strongly differentiated,h251,PERF,5,4,5,3,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h256,strongly differentiated,h256,PERF,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h260,strongly differentiated,h260,PERF,7,4,7,3,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h262,strongly differentiated,h262,PERF,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h263,strongly differentiated,h263,PERF,5,5,5,2,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h277,strongly differentiated,h277,PERF,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h279,strongly differentiated,h279,PERF,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|PERF|h286,strongly differentiated,h286,PERF,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h023,strongly differentiated,h023,REP,3,3,3,4,other,other,kept,seven without gpt-6-luna at effort none
+MA|REP|h118,strongly differentiated,h118,REP,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h136,strongly differentiated,h136,REP,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h141,strongly differentiated,h141,REP,5,6,5,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h166,strongly differentiated,h166,REP,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h204,strongly differentiated,h204,REP,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h212,strongly differentiated,h212,REP,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h232,strongly differentiated,h232,REP,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h251,strongly differentiated,h251,REP,6,4,6,3,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h256,strongly differentiated,h256,REP,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h260,strongly differentiated,h260,REP,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h262,strongly differentiated,h262,REP,7,7,7,0,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h263,strongly differentiated,h263,REP,6,6,6,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h277,strongly differentiated,h277,REP,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h279,strongly differentiated,h279,REP,6,6,6,1,ref,ref,kept,seven without gpt-6-luna at effort none
+MA|REP|h286,strongly differentiated,h286,REP,6,6,6,1,ref,ref,kept,seven without gpt-6-luna at effort none
+Q|PERF|N00,near-identical,N00,PERF,3,0,3,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|PERF|N01,near-identical,N01,PERF,3,0,3,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|PERF|N02,near-identical,N02,PERF,2,0,2,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|PERF|N03,near-identical,N03,PERF,3,0,3,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|PERF|N04,near-identical,N04,PERF,4,0,4,7,ref,other,reversed first,seven without gpt-6-luna at effort none
+Q|PERF|N05,near-identical,N05,PERF,2,0,2,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|PERF|N06,near-identical,N06,PERF,3,0,3,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|PERF|N07,near-identical,N07,PERF,2,0,2,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|PERF|N08,near-identical,N08,PERF,4,0,4,7,ref,other,reversed first,seven without gpt-6-luna at effort none
+Q|PERF|N09,near-identical,N09,PERF,3,0,3,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|PERF|N10,near-identical,N10,PERF,3,0,3,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|PERF|N11,near-identical,N11,PERF,3,0,3,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N00,near-identical,N00,REP,2,0,2,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N01,near-identical,N01,REP,4,0,4,7,ref,other,reversed first,seven without gpt-6-luna at effort none
+Q|REP|N02,near-identical,N02,REP,3,0,3,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N03,near-identical,N03,REP,3,1,3,6,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N04,near-identical,N04,REP,2,0,2,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N05,near-identical,N05,REP,2,0,2,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N06,near-identical,N06,REP,2,0,2,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N07,near-identical,N07,REP,3,0,3,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N08,near-identical,N08,REP,2,0,2,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N09,near-identical,N09,REP,3,0,3,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N10,near-identical,N10,REP,2,0,2,7,other,other,kept,seven without gpt-6-luna at effort none
+Q|REP|N11,near-identical,N11,REP,2,0,2,7,other,other,kept,seven without gpt-6-luna at effort none
+MA|PERF|h023,strongly differentiated,h023,PERF,3,3,3,4,other,other,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h118,strongly differentiated,h118,PERF,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h136,strongly differentiated,h136,PERF,5,5,5,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h141,strongly differentiated,h141,PERF,4,5,4,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h166,strongly differentiated,h166,PERF,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h204,strongly differentiated,h204,PERF,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h212,strongly differentiated,h212,PERF,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h232,strongly differentiated,h232,PERF,6,6,6,1,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h251,strongly differentiated,h251,PERF,6,4,6,3,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h256,strongly differentiated,h256,PERF,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h260,strongly differentiated,h260,PERF,7,4,7,3,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h262,strongly differentiated,h262,PERF,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h263,strongly differentiated,h263,PERF,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h277,strongly differentiated,h277,PERF,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h279,strongly differentiated,h279,PERF,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h286,strongly differentiated,h286,PERF,7,4,7,3,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h023,strongly differentiated,h023,REP,3,3,3,4,other,other,kept,seven without gpt-6-luna at medium effort
+MA|REP|h118,strongly differentiated,h118,REP,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h136,strongly differentiated,h136,REP,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h141,strongly differentiated,h141,REP,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h166,strongly differentiated,h166,REP,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h204,strongly differentiated,h204,REP,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h212,strongly differentiated,h212,REP,6,6,6,1,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h232,strongly differentiated,h232,REP,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h251,strongly differentiated,h251,REP,6,4,6,3,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h256,strongly differentiated,h256,REP,6,4,6,3,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h260,strongly differentiated,h260,REP,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h262,strongly differentiated,h262,REP,6,7,6,0,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h263,strongly differentiated,h263,REP,7,6,7,1,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h277,strongly differentiated,h277,REP,7,5,7,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h279,strongly differentiated,h279,REP,6,6,6,1,ref,ref,kept,seven without gpt-6-luna at medium effort
+MA|REP|h286,strongly differentiated,h286,REP,6,5,6,2,ref,ref,kept,seven without gpt-6-luna at medium effort
+Q|PERF|N00,near-identical,N00,PERF,3,0,3,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|PERF|N01,near-identical,N01,PERF,3,1,3,6,other,other,kept,seven without gpt-6-luna at medium effort
+Q|PERF|N02,near-identical,N02,PERF,2,0,2,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|PERF|N03,near-identical,N03,PERF,3,1,3,6,other,other,kept,seven without gpt-6-luna at medium effort
+Q|PERF|N04,near-identical,N04,PERF,4,1,4,6,ref,other,reversed first,seven without gpt-6-luna at medium effort
+Q|PERF|N05,near-identical,N05,PERF,2,0,2,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|PERF|N06,near-identical,N06,PERF,3,1,3,6,other,other,kept,seven without gpt-6-luna at medium effort
+Q|PERF|N07,near-identical,N07,PERF,3,0,3,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|PERF|N08,near-identical,N08,PERF,4,0,4,7,ref,other,reversed first,seven without gpt-6-luna at medium effort
+Q|PERF|N09,near-identical,N09,PERF,3,0,3,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|PERF|N10,near-identical,N10,PERF,3,1,3,6,other,other,kept,seven without gpt-6-luna at medium effort
+Q|PERF|N11,near-identical,N11,PERF,4,0,4,7,ref,other,reversed first,seven without gpt-6-luna at medium effort
+Q|REP|N00,near-identical,N00,REP,2,0,2,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|REP|N01,near-identical,N01,REP,4,1,4,6,ref,other,reversed first,seven without gpt-6-luna at medium effort
+Q|REP|N02,near-identical,N02,REP,3,0,3,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|REP|N03,near-identical,N03,REP,3,2,3,5,other,other,kept,seven without gpt-6-luna at medium effort
+Q|REP|N04,near-identical,N04,REP,2,1,2,6,other,other,kept,seven without gpt-6-luna at medium effort
+Q|REP|N05,near-identical,N05,REP,2,1,2,6,other,other,kept,seven without gpt-6-luna at medium effort
+Q|REP|N06,near-identical,N06,REP,2,1,2,6,other,other,kept,seven without gpt-6-luna at medium effort
+Q|REP|N07,near-identical,N07,REP,3,0,3,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|REP|N08,near-identical,N08,REP,3,0,3,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|REP|N09,near-identical,N09,REP,3,0,3,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|REP|N10,near-identical,N10,REP,2,0,2,7,other,other,kept,seven without gpt-6-luna at medium effort
+Q|REP|N11,near-identical,N11,REP,3,0,3,7,other,other,kept,seven without gpt-6-luna at medium effort
+MA|PERF|h023,strongly differentiated,h023,PERF,4,4,4,5,other,other,kept,nine with gpt-4.1-mini
+MA|PERF|h118,strongly differentiated,h118,PERF,9,7,9,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h136,strongly differentiated,h136,PERF,6,6,6,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h141,strongly differentiated,h141,PERF,5,6,5,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h166,strongly differentiated,h166,PERF,9,7,9,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h204,strongly differentiated,h204,PERF,8,7,8,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h212,strongly differentiated,h212,PERF,9,7,9,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h232,strongly differentiated,h232,PERF,8,7,8,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h251,strongly differentiated,h251,PERF,7,5,7,4,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h256,strongly differentiated,h256,PERF,8,6,8,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h260,strongly differentiated,h260,PERF,9,5,9,4,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h262,strongly differentiated,h262,PERF,8,7,8,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h263,strongly differentiated,h263,PERF,7,6,7,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h277,strongly differentiated,h277,PERF,9,7,9,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h279,strongly differentiated,h279,PERF,8,6,8,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|PERF|h286,strongly differentiated,h286,PERF,9,6,9,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h023,strongly differentiated,h023,REP,4,3,4,6,other,other,kept,nine with gpt-4.1-mini
+MA|REP|h118,strongly differentiated,h118,REP,9,6,9,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h136,strongly differentiated,h136,REP,8,6,8,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h141,strongly differentiated,h141,REP,7,7,7,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h166,strongly differentiated,h166,REP,9,6,9,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h204,strongly differentiated,h204,REP,9,7,9,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h212,strongly differentiated,h212,REP,8,7,8,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h232,strongly differentiated,h232,REP,9,6,9,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h251,strongly differentiated,h251,REP,8,5,8,4,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h256,strongly differentiated,h256,REP,8,5,8,4,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h260,strongly differentiated,h260,REP,9,6,9,3,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h262,strongly differentiated,h262,REP,8,9,8,0,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h263,strongly differentiated,h263,REP,8,8,8,1,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h277,strongly differentiated,h277,REP,9,7,9,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h279,strongly differentiated,h279,REP,8,7,8,2,ref,ref,kept,nine with gpt-4.1-mini
+MA|REP|h286,strongly differentiated,h286,REP,8,6,8,3,ref,ref,kept,nine with gpt-4.1-mini
+Q|PERF|N00,near-identical,N00,PERF,5,1,5,8,ref,other,reversed first,nine with gpt-4.1-mini
+Q|PERF|N01,near-identical,N01,PERF,5,1,5,8,ref,other,reversed first,nine with gpt-4.1-mini
+Q|PERF|N02,near-identical,N02,PERF,4,0,4,9,other,other,kept,nine with gpt-4.1-mini
+Q|PERF|N03,near-identical,N03,PERF,5,1,5,8,ref,other,reversed first,nine with gpt-4.1-mini
+Q|PERF|N04,near-identical,N04,PERF,6,1,6,8,ref,other,reversed first,nine with gpt-4.1-mini
+Q|PERF|N05,near-identical,N05,PERF,4,0,4,9,other,other,kept,nine with gpt-4.1-mini
+Q|PERF|N06,near-identical,N06,PERF,5,1,5,8,ref,other,reversed first,nine with gpt-4.1-mini
+Q|PERF|N07,near-identical,N07,PERF,4,0,4,9,other,other,kept,nine with gpt-4.1-mini
+Q|PERF|N08,near-identical,N08,PERF,6,0,6,9,ref,other,reversed first,nine with gpt-4.1-mini
+Q|PERF|N09,near-identical,N09,PERF,5,0,5,9,ref,other,reversed first,nine with gpt-4.1-mini
+Q|PERF|N10,near-identical,N10,PERF,5,1,5,8,ref,other,reversed first,nine with gpt-4.1-mini
+Q|PERF|N11,near-identical,N11,PERF,5,0,5,9,ref,other,reversed first,nine with gpt-4.1-mini
+Q|REP|N00,near-identical,N00,REP,4,0,4,9,other,other,kept,nine with gpt-4.1-mini
+Q|REP|N01,near-identical,N01,REP,6,1,6,8,ref,other,reversed first,nine with gpt-4.1-mini
+Q|REP|N02,near-identical,N02,REP,5,0,5,9,ref,other,reversed first,nine with gpt-4.1-mini
+Q|REP|N03,near-identical,N03,REP,5,2,5,7,ref,other,reversed first,nine with gpt-4.1-mini
+Q|REP|N04,near-identical,N04,REP,4,1,4,8,other,other,kept,nine with gpt-4.1-mini
+Q|REP|N05,near-identical,N05,REP,4,1,4,8,other,other,kept,nine with gpt-4.1-mini
+Q|REP|N06,near-identical,N06,REP,4,1,4,8,other,other,kept,nine with gpt-4.1-mini
+Q|REP|N07,near-identical,N07,REP,5,0,5,9,ref,other,reversed first,nine with gpt-4.1-mini
+Q|REP|N08,near-identical,N08,REP,4,0,4,9,other,other,kept,nine with gpt-4.1-mini
+Q|REP|N09,near-identical,N09,REP,4,0,4,9,other,other,kept,nine with gpt-4.1-mini
+Q|REP|N10,near-identical,N10,REP,4,0,4,9,other,other,kept,nine with gpt-4.1-mini
+Q|REP|N11,near-identical,N11,REP,4,0,4,9,other,other,kept,nine with gpt-4.1-mini

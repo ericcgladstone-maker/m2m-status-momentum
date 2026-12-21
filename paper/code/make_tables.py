@@ -57,6 +57,23 @@ SETTING = {
     "sonnet55_off": ("Anthropic", "thinking off", "2,048"),
     "gemini38flash": ("Google", "thinking level medium", "16,000"),
 }
+# Maximum output tokens (reasoning included) and finish status, over every attempt including retries,
+# read directly from the archived provider responses.
+import json as _json
+RAW = {}
+for c in C.CONFIGS:
+    f = C.PROJ / "data" / "c2x_main" / c / "responses.jsonl"
+    if not f.exists():
+        continue
+    mx, n, ok = 0, 0, 0
+    for line in open(f):
+        rec = _json.loads(line)
+        if rec.get("kind") != "response":
+            continue
+        n += 1
+        mx = max(mx, (rec.get("usage") or {}).get("out") or 0)
+        ok += str(rec.get("finish_reason")).lower() in ("stop", "end_turn")
+    RAW[c] = (mx, ok, n)
 rows = []
 for c in C.CONFIGS:
     fam, setting, cap = SETTING[c]
@@ -66,10 +83,13 @@ for c in C.CONFIGS:
         miss = int(s["no_choice"].sum() + s["ineligible"].sum())
         miss = 1008 - int(s["ok"].sum())
         rm = "–" if pd.isna(t["reasoning_mean"]) else f"{t['reasoning_mean']:.0f}"
-        rows.append([C.SHORT[c].split(" (")[0], fam, setting, cap, f"{t['out_mean']:.0f}", rm, miss, f"${t['cost']:.2f}"])
+        mx, ok, n = RAW[c]
+        rows.append([C.SHORT[c].split(" (")[0], fam, setting, cap, f"{t['out_mean']:.0f}", f"{mx:,}", rm,
+                     f"{ok:,} of {n:,}", miss, f"${t['cost']:.2f}"])
     else:
-        rows.append(["gpt-4.1-mini-2025-04-14", fam, setting, cap, "–", "–", "–", "–"])
-write("S1_systems", md(["Model", "Family", "Setting", "Output cap", "Mean output tokens", "Mean reasoning tokens", "Missing final responses", "Cost"], rows))
+        rows.append(["gpt-4.1-mini-2025-04-14", fam, setting, cap, "–", "–", "–", "–", "–", "–"])
+write("S1_systems", md(["Model", "Family", "Setting", "Output cap", "Mean output tokens", "Maximum output tokens", "Mean reasoning tokens",
+                        "Responses finished normally", "Missing final responses", "Cost"], rows))
 
 # S2. Mirror pairs
 rows = []
@@ -116,7 +136,7 @@ for c in C.CONFIGS:
         cc, fb, sb = round(d.content_consistent * n), round(d.first_both * n), round(d.second_both * n)
         rows.append([C.SHORT[c], "near-identical" if g == "N" else "strong", n, cc, fb, sb,
                      r2(d.PE), r2(1 - d.content_consistent), r2(d.bound_2min)])
-write("S6_composition", md(["System", "Config.", "Histories", "Same record", "First in both", "Second in both", "PE", "1 − same-record share", "2 min{P, 1 − P}"], rows))
+write("S6_composition", md(["System", "Comparison type", "Comparisons", "Same record", "First in both", "Second in both", "PE", "1 − same-record share", "2 min{P, 1 − P}"], rows))
 
 # S7. Constant-weight benchmark
 bm = pd.read_csv(X / "bound_model_benchmark.csv")
@@ -135,7 +155,7 @@ for _, b in bm[bm.model == "slope"].iterrows():
                  om(pfb), r2(ofb), om(o.N_obs_minus_pred)])
     rowsB.append([C.SHORT[b.config] + deg, b.record, om(b.gamma), om(b.pred_PE_N), r2(b.obs_PE_N),
                   om(b.pred_PE_strong), r2(b.obs_PE_strong)])
-write("S7_benchmark_slope", md(["System", "Record", "E Pred.", "E Obs.", "E Obs. − Pred.", "N Pred.", "N Obs.", "N Obs. − Pred."], rows))
+write("S7_benchmark_slope", md(["System", "Record", "Identical Pred.", "Identical Obs.", "Identical Obs. − Pred.", "Near-identical Pred.", "Near-identical Obs.", "Near-identical Obs. − Pred."], rows))
 write("S7_benchmark_slope_B", md(["System", "Record", "γ", "N PE Pred.", "N PE Obs.", "Strong PE Pred.", "Strong PE Obs."], rowsB))
 rows = []
 for _, b in bm[bm.model == "rw"].iterrows():
@@ -143,7 +163,7 @@ for _, b in bm[bm.model == "rw"].iterrows():
     om = (lambda v: "†") if deg else r2
     rows.append([C.SHORT[b.config] + ("†" if deg else ""), b.record, om(b["lambda"]), om(b.gamma), om(b.pred_first_E), r2(b.obs_first_E),
                  om(b.pred_PE_N), r2(b.obs_PE_N), om(b.pred_PE_strong), r2(b.obs_PE_strong)])
-write("S7b_benchmark_rw", md(["System", "Record", "λ", "γ", "E Pred.", "E Obs.", "N PE Pred.", "N PE Obs.", "Strong PE Pred.", "Strong PE Obs."], rows))
+write("S7b_benchmark_rw", md(["System", "Record", "λ", "γ", "Identical Pred.", "Identical Obs.", "Near-identical PE Pred.", "Near-identical PE Obs.", "Strong PE Pred.", "Strong PE Obs."], rows))
 
 # S8. Luna
 g = pd.read_csv(X / "bound_luna_gamma.csv")
@@ -178,7 +198,7 @@ for c in C.CONFIGS[1:]:
     a = agr[agr.config == c].set_index("component")["same"]
     rows.append([C.SHORT[c], r2(stab.loc[c, "repeat_same"]), r2(stab.loc[c, "order_invariant_share"]),
                  r2(a["MA"]), r2(a["Q"]), r2(a["R"]), r2(a["E"])])
-write("S9_stability", md(["System", "Same choice on resent request", "Same record across display orders", "Agreement with gpt-4.1-mini: mirror pairs", "Cue cells", "Placement", "Identical"], rows))
+write("S9_stability", md(["System", "Repeat agreement", "Same record in both listing orders", "Agreement with gpt-4.1-mini: mirror pairs", "Cue pairs", "Placement", "Identical"], rows))
 
 # S10. Placement gradient
 rows = []
@@ -186,7 +206,7 @@ for c in C.CONFIGS:
     for rec in ["PERF", "REP"]:
         rows.append([C.SHORT[c], rec] + [pt(get(EST, c, f"P(D) offset{o} {rec}")) for o in range(4)]
                     + [pt(get(EST, c, f"first-both offset{o} {rec}")) for o in range(4)] + [ci(get(EST, c, f"F6 step S {rec}"))])
-write("S10_placement", md(["System", "Record", "P(D) offset 0", "1", "2", "3", "First-listed in both, offset 0", "1", "2", "3", "Step S"], rows))
+write("S10_placement", md(["System", "Record", "P(late-high), offset 0", "1", "2", "3", "First-listed in both, offset 0", "1", "2", "3", "Step S"], rows))
 
 # S11. Joint fits
 jf = pd.read_csv(X / "joint_fits.csv")
@@ -216,8 +236,8 @@ for rec in ["PERF", "REP"]:
     for dec_ in ["RELY", "ASSIGN"]:
         for s in ["S0", "S1"]:
             v = m.loc[f"A {rec}-{dec_}-{s}: P(Up) - .5"]
-            rows.append([rec, dec_, s, f"{r2(0.5 - v.value)} ({r2(0.5 - v.hi95)}, {r2(0.5 - v.lo95)})"])
-write("S13_c2_cells", md(["Record", "Decision", "Process statement", "Share choosing the late-high record (95% CI)"], rows))
+            rows.append([rec, dec_, {"S0": "No", "S1": "Yes"}[s], f"{r2(0.5 - v.value)} ({r2(0.5 - v.hi95)}, {r2(0.5 - v.lo95)})"])
+write("S13_c2_cells", md(["Record", "Decision", "Fixed-probability statement", "Share choosing the late-high record (95% CI)"], rows))
 rows = []
 for k in ["A S0: record contrast (REP - PERF), averaged over decisions", "A S0: decision contrast (ASSIGN - RELY), averaged over records",
           "A S0: record x decision interaction", "A S1: record contrast (REP - PERF), averaged over decisions",
@@ -227,7 +247,7 @@ for k in ["A S0: record contrast (REP - PERF), averaged over decisions", "A S0: 
         cand = [i for i in m.index if i.startswith(k[:40])]
         k = cand[0]
     v = m.loc[k]
-    rows.append([k.replace("A S0: ", "Without process statement: ").replace("A S1: ", "With process statement: ").replace("A: ", ""),
+    rows.append([k.replace("A S0: ", "Without the statement: ").replace("A S1: ", "With the statement: ").replace("A: disclosure contrast (S1 - S0)", "Statement contrast (with minus without)").replace("A: ", ""),
                  f"{r2(v.value)} ({r2(v.lo95)}, {r2(v.hi95)})"])
 write("S13b_c2_contrasts", md(["Contrast, in P(choose the record with the final move up)", "Estimate (95% CI)"], rows))
 print("tables:", sorted(p.name for p in OUT.iterdir()))
@@ -241,7 +261,19 @@ for _, a in ag.iterrows():
                  f"{r2(a.agree_Yfirst)} ({r2(a.Yfirst_lo)}, {r2(a.Yfirst_hi)})", f"{r2(a.agree_Ysecond)} ({r2(a.Ysecond_lo)}, {r2(a.Ysecond_hi)})",
                  f"{r2(a['diff'])} ({r2(a.diff_lo)}, {r2(a.diff_hi)})", f"{int(a.unanimous_Yfirst)} / {int(a.unanimous_Ysecond)} of {int(a.histories)}",
                  f"{r2(a.shareY_Yfirst)} / {r2(a.shareY_Ysecond)}"])
-write("S17_agreement", md(["Systems", "Mean pairwise agreement, Y first", "Y second", "Difference", "Histories with all systems choosing alike, Y first / Y second", "Share choosing Y, Y first / Y second"], rows))
+write("S17_agreement", md(["Systems", "Mean pairwise agreement, Y first", "Y second", "Difference", "Comparisons with all systems choosing alike, Y first / Y second", "Share choosing Y, Y first / Y second"], rows))
+
+# S17b. Majority verdict across listing orders (post hoc)
+mv = pd.read_csv(C.DRAFT / "si" / "majority_verdict.csv")
+rows = []
+for _, a in mv.iterrows():
+    rows.append([a.panel.replace("eight replication", "Eight replication systems").replace("nine with gpt-4.1-mini", "Nine systems, with gpt-4.1-mini")
+                 .replace("seven without", "Seven systems, without"),
+                 a.set[0].upper() + a.set[1:], int(a.comparisons), int(a.kept), int(a["tie one"]), int(a["tie both"]),
+                 int(a["reversed first"]), int(a["reversed second"]),
+                 f"{r2(a.share_reversed)} ({r2(a.share_reversed_lo)}, {r2(a.share_reversed_hi)})"])
+write("S17b_majority", md(["Systems", "Comparison type", "Comparisons", "Majority kept", "Tie in one order", "Tie in both orders",
+                           "Reversed, first-listed chosen in both", "Reversed, second-listed chosen in both", "Share reversed (95% CI)"], rows))
 
 # S18/S19. Replication assessment against the prospective commitments
 RS = pd.read_csv(C.DRAFT / "si" / "replication_summary.csv")
@@ -258,7 +290,7 @@ def rs_table(name, stats, heads):
 rs_table("S18_replication_central",
          ["F1 P(D) MA pooled", "F1 trend gradient (t3-t1) pooled", "F2 AX-AY pooled",
           "F4 contrast low-evidence minus strong pooled", "F7 first-listed share E pooled", "F7 first-both share N pooled"],
-         ["1. P(late-high) − .5", "1. Trend gradient", "2. AX − AY", "4. Configuration contrast in position effect",
+         ["1. P(late-high) − .5", "1. Trend gradient", "2. AX − AY", "4. Similarity contrast in position effect",
           "7. First-listed, identical", "7. First-listed in both orders, near-identical"])
 rs_table("S19_replication_secondary",
          ["F3 T-N pooled", "F3 W-N pooled", "F3 T-W pooled", "F5 placement (off0,1 minus off2,3) PERF",

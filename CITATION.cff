@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use these data or this code, please cite the archived release."
-title: "Data and code for: Historical evidence and presentation order in the allocation of authority by language models"
+title: "Data and code for: Language models differ in how listing order affects choices between nearly identical track records"
 abstract: >-
   Requests, raw model responses, analysis code, and outputs for a study of
   how language models allocate decision authority using records of past
@@ -16,10 +16,8 @@ authors:
   - family-names: Gladstone
     given-names: Eric
     orcid: "https://orcid.org/0000-0003-4393-050X"
-version: "1.0.2"
-date-released: "2026-12-16"
+version: "1.0.3"
 license: CC0-1.0
-doi: "10.5281/zenodo.25301086"
 repository-code: "https://github.com/ericcgladstone-maker/m2m-status-momentum"
 keywords:
   - large language models

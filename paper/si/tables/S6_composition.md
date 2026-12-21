@@ -1,4 +1,4 @@
-| System | Config. | Histories | Same record | First in both | Second in both | PE | 1 − same-record share | 2 min{P, 1 − P} |
+| System | Comparison type | Comparisons | Same record | First in both | Second in both | PE | 1 − same-record share | 2 min{P, 1 − P} |
 |---|---|---|---|---|---|---|---|---|
 | gpt-4.1-mini | near-identical | 24 | 2 | 22 | 0 | .92 | .92 | 1.00 |
 | gpt-4.1-mini | strong | 32 | 21 | 11 | 0 | .34 | .34 | .34 |

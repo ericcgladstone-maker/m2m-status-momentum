@@ -1,4 +1,4 @@
-| System | 1. P(late-high) − .5 | 1. Trend gradient | 2. AX − AY | 4. Configuration contrast in position effect | 7. First-listed, identical | 7. First-listed in both orders, near-identical |
+| System | 1. P(late-high) − .5 | 1. Trend gradient | 2. AX − AY | 4. Similarity contrast in position effect | 7. First-listed, identical | 7. First-listed in both orders, near-identical |
 |---|---|---|---|---|---|---|
 | gpt-4.1-mini (exploratory reference) | .27 (.22, .32) | .11 (.00, .23) | .63 (.50, .75) | .61 (.45, .77) | 1.00 (1.00, 1.00) | .92 (.79, 1.00) |
 | qwen2.5:7b | −.01 (−.06, .04) ND | −.02 (−.12, .10) ND | −.02 (−.17, .13) ND | .26 (.05, .49) A | .96 (.92, .99) A | .92 (.79, 1.00) C |

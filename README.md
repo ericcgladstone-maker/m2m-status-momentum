@@ -1,4 +1,4 @@
-# Data and code for Historical evidence and presentation order in the allocation of authority by language models
+# Data and code for Language models differ in how listing order affects choices between nearly identical track records
 
 **Author:** Eric Gladstone (ORCID 0000-0003-4393-050X)
 
@@ -38,22 +38,39 @@ python3 code/c2x_bound.py                # composition of paired outcomes and th
 python3 code/c2x_reconcile.py            # observed minus predicted for the prospective benchmark outcomes
 cd paper/code
 python3 agreement_near_identical.py
+python3 majority_verdict.py
+python3 majority_verdict_independent.py
 python3 replication_summary.py
 python3 placement_core_bootstrap.py   # post hoc sensitivity: cores resampled with all four placements
+python3 joint_record_bootstrap.py
 python3 make_tables.py
 python3 make_figures.py
 python3 check_figures.py
 ```
 
-Generated table files keep their original identifiers, which do not always match the table numbers in the published SI. The correspondence is as follows: S1_systems, Table S1b. S13_c2_cells, Table S2. S13b_c2_contrasts, Table S3. S10_placement, Table S4. S11_joint_fits, Table S5. S7_benchmark_slope and S7_benchmark_slope_B, Table S6A and S6B. S7b_benchmark_rw, Table S7. S2_mirror, Table S8. S3_cue_rates, Table S9. S4_cue_contrasts, Table S10. S12_tw_contrasts, Table S11. S5_position, Table S12. S9_stability, Table S13. S6_composition, Table S14. S8b_luna_contrasts, Table S15. S8_luna_gamma, Table S16. S17_agreement, Table S17. S18_replication_central, Table S18. S19_replication_secondary, Table S19.
+Generated table files keep their original identifiers, which do not always match the table numbers in the published SI. The correspondence is as follows: S1_systems, Table S1b. S13_c2_cells, Table S2. S13b_c2_contrasts, Table S3. S10_placement, Table S4. S11_joint_fits, Table S5. S7_benchmark_slope and S7_benchmark_slope_B, Table S6A and S6B. S7b_benchmark_rw, Table S7. S2_mirror, Table S8. S3_cue_rates, Table S9. S4_cue_contrasts, Table S10. S12_tw_contrasts, Table S11. S5_position, Table S12. S9_stability, Table S13. S6_composition, Table S14. S8b_luna_contrasts, Table S15. S8_luna_gamma, Table S16. S17_agreement, Table S17. S18_replication_central, Table S18. S17b_majority, Table S17b. S19_replication_secondary, Table S19.
 
 Re-sending requests requires provider keys, which the execution code reads from environment variables (`OPENAI_API_KEY`, `ANTHROPIC_API_KEY`, `GEMINI_API_KEY`) or from an optional `.env` file at the repository root. A local Ollama server is required for qwen2.5:7b. Hosted models change and retire, so re-sent requests may not reproduce the logged responses. The logs are the record of what each system returned.
+
+## Rebuilding Tables S1b and S17b
+
+Run these commands at the root of an extracted copy. This regenerates the replication request summaries from the raw logs, recomputes both majority tallies, and rebuilds the tables. The other tables can use the archived model fits. No provider credentials or model calls are needed.
+
+```sh
+python3 code/c2x_analysis.py
+python3 paper/code/majority_verdict.py
+python3 paper/code/majority_verdict_independent.py
+python3 paper/code/make_tables.py
+```
+
+- Table S1b is regenerated as `paper/si/tables/S1_systems.md`. Its maximum token counts and finish statuses are read from every archived replication attempt, including re-asks.
+- Table S17b is regenerated as `paper/si/tables/S17b_majority.md`. The primary and independent majority scripts write the results used to check the eight-, seven-, and nine-system panel tallies.
 
 ## Notes
 
 - Each run log begins with SHA-256 hashes of the source files used. Three files differ from the hashed versions only in the path to the local key file (`c2x_transports.py`, `smrunner.py`) and in a docstring reference to a private file (`smparse.py`). No logic was changed.
-- The principal replication estimates use histories as the unit of analysis. A history comprises a pair of records, its record type, and its wording. Distinguishable records were presented in both orders. Identical pairs were presented once. The principal bootstrap resamples histories within component, record type, and cell. The agreement analysis resamples numerical pairs jointly across record types and display orders.
-- Five of 8,064 replication requests lacked a valid choice after one retry. Histories with a missing choice were excluded from the affected system's history-level estimates. Request-level model fits retained valid responses.
+- The principal replication estimates use comparisons as the unit of analysis. A comparison comprises a pair of records, its record type, and its wording. The code calls a comparison a history (identifier `hid`). Distinguishable records were presented in both orders. Identical pairs were presented once. The principal bootstrap resamples comparisons within component, record type, and cell. The agreement analysis resamples numerical pairs jointly across record types and display orders.
+- Five of 8,064 replication requests lacked a valid choice after one retry. Comparisons with a missing choice were excluded from the affected system's comparison-level estimates. Request-level model fits retained valid responses.
 
 ## License
 

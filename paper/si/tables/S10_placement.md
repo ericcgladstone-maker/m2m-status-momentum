@@ -1,4 +1,4 @@
-| System | Record | P(D) offset 0 | 1 | 2 | 3 | First-listed in both, offset 0 | 1 | 2 | 3 | Step S |
+| System | Record | P(late-high), offset 0 | 1 | 2 | 3 | First-listed in both, offset 0 | 1 | 2 | 3 | Step S |
 |---|---|---|---|---|---|---|---|---|---|---|
 | gpt-4.1-mini | PERF | .90 | .92 | .63 | .63 | .17 | .17 | .67 | .67 | .30 (.10, .49) |
 | gpt-4.1-mini | REP | .71 | .77 | .67 | .71 | .54 | .46 | .58 | .58 | .16 (−.08, .38) |
